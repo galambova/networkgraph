@@ -1,0 +1,70 @@
+<core:FragmentDefinition
+	xmlns="sap.m"
+	xmlns:core="sap.ui.core"
+	xmlns:f="sap.ui.layout.form">
+	<ResponsivePopover
+		title="Detail uzlu"
+		contentWidth="380px"
+		contentHeight="400px"
+		placement="Auto">
+
+		<!-- 1. OBSAH POPOVERU -->
+		<content>
+			<IconTabBar
+				expandable="false"
+				stretchContentHeight="true"
+				class="sapUiResponsiveContentPadding">
+				<items>
+					<!-- Záložka: Detailní informace -->
+					<IconTabFilter
+						key="info"
+						icon="sap-icon://hint"
+						text="Informace">
+						<VBox>
+							<!-- Hlavička s názvem a popisem -->
+							<HBox alignItems="Center" class="sapUiSmallMarginBottom">
+								<VBox>
+									<Title text="{/title}" wrapping="true" level="H3"/>
+									<ObjectIdentifier title="Číslo dokladu" text="{/description}" class="sapUiTinyMarginTop"/>
+								</VBox>
+							</HBox>
+
+							<!-- Dynamický seznam atributů -->
+							<f:SimpleForm
+								editable="false"
+								layout="ResponsiveGridLayout"
+								labelSpanL="5" labelSpanM="5"
+								emptySpanL="0" emptySpanM="0"
+								columnsL="1" columnsM="1">
+								<f:content>
+									<core:Title text="Atributy"/>
+									<!-- Zde se dynamicky vkládá obsah pro každý atribut -->
+									<core:Fragment fragmentName="sap.suite.ui.commons.sample.NetworkGraphOrgChart.AttributeFragment" type="XML"/>
+								</f:content>
+							</f:SimpleForm>
+						</VBox>
+					</IconTabFilter>
+
+					<!-- Záložka: Manažerský přehled -->
+					<IconTabFilter
+						key="manager"
+						icon="sap-icon://manager"
+						text="Manažerský přehled">
+						<VBox class="sapUiContentPadding">
+							<Title text="Souhrnné hodnocení" level="H4" class="sapUiSmallMarginBottom"/>
+							<Text text="Tato sekce poskytuje rychlý manažerský přehled o stavu a klíčových metrikách souvisejících s tímto dokladem. Aktuálně nejsou k dispozici žádná specifická data pro automatizované hodnocení." />
+							<Title text="Doporučení" level="H4" class="sapUiSmallMarginTop sapUiSmallMarginBottom"/>
+							<Text text="Doporučuje se provést manuální kontrolu všech navázaných finančních operací a smluvních dodatků. Zvláštní pozornost věnujte položkám s překročeným rozpočtem nebo blížícím se termínem platnosti." />
+						</VBox>
+					</IconTabFilter>
+				</items>
+			</IconTabBar>
+		</content>
+
+		<!-- 2. TLAČÍTKO PRO ZAVŘENÍ (správné umístění) -->
+		<endButton>
+			<Button text="Zavřít" press="handleClose" />
+		</endButton>
+		
+	</ResponsivePopover>
+</core:FragmentDefinition>

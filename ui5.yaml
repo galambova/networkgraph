@@ -1,0 +1,9 @@
+specVersion: "3.0"
+metadata:
+  name: sap-suite-ui-commons-sample--network-graph-org-chart
+type: application
+framework:
+  name: SAPUI5
+  version: "1.120.41"
+  libraries:
+    - name: themelib_sap_horizon

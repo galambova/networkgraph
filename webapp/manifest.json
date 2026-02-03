@@ -1,0 +1,47 @@
+{
+    "_version": "1.12.0",
+    "sap.app": {
+      "id": "sap.suite.ui.commons.sample.NetworkGraphOrgChart",
+      "type": "application",
+      "title": "Network Graph - Org Chart",
+      "description": "Sample of Network Graph",
+      "applicationVersion": {
+        "version": "1.0.0"
+      }
+    },
+    "sap.ui": {
+      "fullwidth": true,
+      "technology": "UI5",
+      "deviceTypes": {
+        "desktop": true,
+        "tablet": true,
+        "phone": true
+      }
+    },
+    "sap.ui5": {
+      "rootView": {
+        "viewName": "sap.suite.ui.commons.sample.NetworkGraphOrgChart.NetworkGraph",
+        "type": "XML",
+        "async": true,
+        "id": "graphView"
+      },
+      "dependencies": {
+        "minUI5Version": "1.120.0",
+        "libs": {
+          "sap.m": {},
+          "sap.ui.core": {},
+          "sap.suite.ui.commons": {}
+        }
+      },
+      "contentDensities": {
+        "compact": true,
+        "cozy": true
+      },
+      "models": {
+        "": {
+          "type": "sap.ui.model.json.JSONModel",
+          "uri": "graph.json"
+        }
+      }
+    }
+  }

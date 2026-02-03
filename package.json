@@ -1,0 +1,13 @@
+{
+  "name": "sap-suite-ui-commons-sample--network-graph-org-chart",
+  "version": "1.0.0",
+  "author": "SAP SE",
+  "description": "Sample: Org Chart",
+  "scripts": {
+    "start": "ui5 serve",
+    "build": "ui5 build"
+  },
+  "devDependencies": {
+    "@ui5/cli": "^3"
+  }
+}

@@ -1,0 +1,7 @@
+<core:FragmentDefinition
+	xmlns="sap.m"
+	xmlns:core="sap.ui.core">
+	<!-- Tento fragment se iteruje pro každý objekt v poli 'attributes' -->
+	<Label text="{label}" />
+	<Text text="{value}" />
+</core:FragmentDefinition>
