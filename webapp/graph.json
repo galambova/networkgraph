@@ -5,7 +5,13 @@
 			"title": "Investiční záměr - Založení rozpočtu",
 			"icon": "sap-icon://documents",
 			"supervisor": "DA910363B20C1EE8B394A345501815AB",
-			"attributes": [{"label": "Počet položek", "value": "3"}],
+			"attributes": [
+				{
+					"label": "Počet položek",
+					"value": "3"
+				}
+			],
+			"group": "IZ ROZPOCET",
 			"status": "ContractInformation",
 			"collapsed": true
 		},
@@ -14,23 +20,28 @@
 			"title": "PCNL - Založení PCNL",
 			"icon": "sap-icon://documents",
 			"supervisor": "DA910363B20C1EE8B394A345501815AB",
-			"attributes": [{"label": "Počet položek", "value": "13"}],
+			"attributes": [
+				{
+					"label": "Počet položek",
+					"value": "13"
+				}
+			],
+			"group": "PCNL PCNL",
 			"status": "ContractInformation",
 			"collapsed": true
 		},
-		{
-			"id": "group-PCNL-2018", "title": "Rok 2018", "supervisor": "group-PCNL-PCNL", "attributes": [{"label": "Počet", "value": "1"}], "icon": "sap-icon://calendar", "collapsed": true, "status": "ContractInformation"},
-		{	"id": "group-PCNL-2019", "title": "Rok 2019", "supervisor": "group-PCNL-PCNL", "attributes": [{"label": "Počet", "value": "2"}], "icon": "sap-icon://calendar", "collapsed": true, "status": "ContractInformation"},
-		{	"id": "group-PCNL-2020", "title": "Rok 2020", "supervisor": "group-PCNL-PCNL", "attributes": [{"label": "Počet", "value": "3"}], "icon": "sap-icon://calendar", "collapsed": true, "status": "ContractInformation"},
-		{	"id": "group-PCNL-2021", "title": "Rok 2021", "supervisor": "group-PCNL-PCNL", "attributes": [{"label": "Počet", "value": "5"}], "icon": "sap-icon://calendar", "collapsed": true, "status": "ContractInformation"},
-		{	"id": "group-PCNL-2022", "title": "Rok 2022", "supervisor": "group-PCNL-PCNL", "attributes": [{"label": "Počet", "value": "1"}], "icon": "sap-icon://calendar", "collapsed": true, "status": "ContractInformation"},
-		{	"id": "group-PCNL-2023", "title": "Rok 2023", "supervisor": "group-PCNL-PCNL", "attributes": [{"label": "Počet", "value": "2"}], "icon": "sap-icon://calendar", "collapsed": true, "status": "ContractInformation"},
 		{
 			"id": "group-VR-VR",
 			"title": "Výběrové řízení - Založení VŘ",
 			"icon": "sap-icon://documents",
 			"supervisor": "DA9106D849001EDBBFCBFD34AA554222",
-			"attributes": [{"label": "Počet položek", "value": "3"}],
+			"attributes": [
+				{
+					"label": "Počet položek",
+					"value": "3"
+				}
+			],
+			"group": "VR VR",
 			"status": "ContractInformation",
 			"collapsed": true
 		},
@@ -39,7 +50,13 @@
 			"title": "Smlouva - Založení smlouvy",
 			"icon": "sap-icon://documents",
 			"supervisor": "DA9106D849001EEBA1E2B85749DB924C",
-			"attributes": [{"label": "Počet položek", "value": "8"}],
+			"attributes": [
+				{
+					"label": "Počet položek",
+					"value": "8"
+				}
+			],
+			"group": "SML SML",
 			"status": "ContractInformation",
 			"collapsed": true
 		},
@@ -48,7 +65,13 @@
 			"title": "Investiční záměr - Založení podakce",
 			"icon": "sap-icon://documents",
 			"supervisor": "DA910363B20C1EE8B394A345501815AB",
-			"attributes": [{"label": "Počet položek", "value": "4"}],
+			"attributes": [
+				{
+					"label": "Počet položek",
+					"value": "4"
+				}
+			],
+			"group": "IZ PODAKCE",
 			"status": "ContractInformation",
 			"collapsed": true
 		},
@@ -57,7 +80,13 @@
 			"title": "Investiční záměr - Založení dodatku",
 			"icon": "sap-icon://documents",
 			"supervisor": "DA910363B20C1ED9A1ED6E75F2C6CA42",
-			"attributes": [{"label": "Počet položek", "value": "1"}],
+			"attributes": [
+				{
+					"label": "Počet položek",
+					"value": "1"
+				}
+			],
+			"group": "IZ DODATEK",
 			"status": "ContractInformation",
 			"collapsed": true
 		},
@@ -66,283 +95,1638 @@
 			"title": "Smlouva - Založení dodatku",
 			"icon": "sap-icon://documents",
 			"supervisor": "DA9106D849001EDAA589C77CCD430049",
-			"attributes": [{"label": "Počet položek", "value": "6"}],
+			"attributes": [
+				{
+					"label": "Počet položek",
+					"value": "6"
+				}
+			],
+			"group": "SML DODATEK",
 			"status": "ContractInformation",
 			"collapsed": true
 		},
 		{
-			"id": "DA910363B20C1EE8B394A345501815AB", "title": "Rekonstrukce Bonbonek", "description": "229700.00", "status": "ContractSuccess",
-			"attributes": [{"label": "Číslo smlouvy", "value": "229700.00"}, {"label": "Číslo SPP", "value": "229700.00"}, {"label": "Číslo výjimky", "value": null}, {"label": "Popis předmětu plnění", "value": "Jedná se o aktualizaci IŽ vlivem posunu"}]
+			"id": "DA910363B20C1EE8B394A345501815AB",
+			"title": "Rekonstrukce Bonbonek",
+			"description": "229700.00",
+			"group": "IZ CREATE",
+			"status": "ContractSuccess",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "229700.00"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.00"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": null
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Jedná se o aktualizaci IŽ vlivem posunu"
+				}
+			]
 		},
 		{
-			"id": "2EACA7EB6F021EEE89A76D9CC1E54652", "supervisor": "group-IZ-ROZPOCET", "title": "Rekonstrukce Bonbonek", "description": "229700.08", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "229700.08"}, {"label": "Číslo SPP", "value": "229700.08"}, {"label": "Číslo výjimky", "value": null}, {"label": "Popis předmětu plnění", "value": "Jedná se o aktualizaci IŽ vlivem posunu"}]
+			"id": "2EACA7EB6F021EEE89A76D9CC1E54652",
+			"supervisor": "group-IZ-ROZPOCET",
+			"title": "Rekonstrukce Bonbonek",
+			"description": "229700.08",
+			"group": "IZ ROZPOCET",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "229700.08"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.08"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": null
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Jedná se o aktualizaci IŽ vlivem posunu"
+				}
+			]
 		},
 		{
-			"id": "2EACA7EB6F021EEE82B6E833F8BF1967", "supervisor": "group-IZ-ROZPOCET", "title": "Rekonstrukce Bonbonek", "description": "229700.07", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "229700.07"}, {"label": "Číslo SPP", "value": "229700.07"}, {"label": "Číslo výjimky", "value": null}, {"label": "Popis předmětu plnění", "value": "Jedná se o aktualizaci IŽ vlivem posunu"}]
+			"id": "2EACA7EB6F021EEE82B6E833F8BF1967",
+			"supervisor": "group-IZ-ROZPOCET",
+			"title": "Rekonstrukce Bonbonek",
+			"description": "229700.07",
+			"group": "IZ ROZPOCET",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "229700.07"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.07"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": null
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Jedná se o aktualizaci IŽ vlivem posunu"
+				}
+			]
 		},
 		{
-			"id": "2EACA7EB6F021EDE91C8F71BD1AEC642", "supervisor": "group-PCNL-2023", "title": "Rámcová smlouva na výkon činnosti TDI", "description": "2023004985", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "2023004985"}, {"label": "Číslo SPP", "value": "229700.00"}, {"label": "Číslo výjimky", "value": ""}, {"label": "Popis předmětu plnění", "value": "Jedná se o VŘ na Dodavatele činnosti TDI"}]
+			"id": "2EACA7EB6F021EDE91C8F71BD1AEC642",
+			"supervisor": "group-PCNL-PCNL",
+			"title": "Rámcová smlouva na výkon činnosti TDI",
+			"description": "2023004985",
+			"group": "PCNL PCNL",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "2023004985"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.00"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": ""
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Jedná se o VŘ na Dodavatele činnosti TDI"
+				}
+			]
 		},
 		{
-			"id": "2EACA7EB6F021EEE94815917B5D28568", "supervisor": "DA9106D849001EDBBFCBFD34AA554222", "title": "Rámcová smlouva na výkon činnosti TDI", "description": "VR/0227009062", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "VR/0227009062"}, {"label": "Číslo SPP", "value": "229700.00"}, {"label": "Číslo výjimky", "value": null}, {"label": "Popis předmětu plnění", "value": "Jedná se o VŘ na Dodavatele činnosti TDI"}]
+			"id": "2EACA7EB6F021EEE94815917B5D28568",
+			"supervisor": "DA9106D849001EDBBFCBFD34AA554222",
+			"title": "Rámcová smlouva na výkon činnosti TDI",
+			"description": "VR/0227009062",
+			"group": "VR VR",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "VR/0227009062"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.00"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": null
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Jedná se o VŘ na Dodavatele činnosti TDI"
+				}
+			]
 		},
 		{
-			"id": "DA9106D849001EEBA1E2B85749DB924C", "supervisor": "group-PCNL-2021", "title": "Rekonstrukce Bonbonek", "description": "2021003638", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "2021003638"}, {"label": "Číslo SPP", "value": "229700.00"}, {"label": "Číslo výjimky", "value": ""}, {"label": "Popis předmětu plnění", "value": "Žádám o uzavření SMLOUVY O ZACHOVÁNÍ MLČ"}]
+			"id": "DA9106D849001EEBA1E2B85749DB924C",
+			"supervisor": "group-PCNL-PCNL",
+			"title": "Rekonstrukce Bonbonek",
+			"description": "2021003638",
+			"group": "PCNL PCNL",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "2021003638"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.00"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": ""
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Žádám o uzavření SMLOUVY O ZACHOVÁNÍ MLČ"
+				}
+			]
 		},
 		{
-			"id": "DA9106D849001EEBA1E5A345E08189D9", "supervisor": "group-SML-SML", "title": "NDA k projektu PD Admin. budova T1", "description": "0228007887", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "0228007887"}, {"label": "Číslo SPP", "value": "501467.00"}, {"label": "Číslo výjimky", "value": null}, {"label": "Popis předmětu plnění", "value": "NDA k projektu PD Administrativní budova"}]
+			"id": "DA9106D849001EEBA1E5A345E08189D9",
+			"supervisor": "group-SML-SML",
+			"title": "NDA k projektu PD Admin. budova T1",
+			"description": "0228007887",
+			"group": "SML SML",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "0228007887"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "501467.00"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": null
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "NDA k projektu PD Administrativní budova"
+				}
+			]
 		},
 		{
-			"id": "DA9106D849001EEBA3C5E5394624D1EE", "supervisor": "group-SML-SML", "title": "NDA Bilfinger Tebodin", "description": "0227007913", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "0227007913"}, {"label": "Číslo SPP", "value": "229700.00"}, {"label": "Číslo výjimky", "value": null}, {"label": "Popis předmětu plnění", "value": "Smlouva na zachování mlčenlivosti při mo"}]
+			"id": "DA9106D849001EEBA3C5E5394624D1EE",
+			"supervisor": "group-SML-SML",
+			"title": "NDA Bilfinger Tebodin",
+			"description": "0227007913",
+			"group": "SML SML",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "0227007913"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.00"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": null
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Smlouva na zachování mlčenlivosti při mo"
+				}
+			]
 		},
 		{
-			"id": "DA9106D849001EDD96B6BD027BE1021C", "supervisor": "group-IZ-ROZPOCET", "title": "Rekonstrukce Bonbonek", "description": "229700.06", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "229700.06"}, {"label": "Číslo SPP", "value": "229700.06"}, {"label": "Číslo výjimky", "value": null}, {"label": "Popis předmětu plnění", "value": "Jedná se o aktualizaci IŽ vlivem posunu"}]
+			"id": "DA9106D849001EDD96B6BD027BE1021C",
+			"supervisor": "group-IZ-ROZPOCET",
+			"title": "Rekonstrukce Bonbonek",
+			"description": "229700.06",
+			"group": "IZ ROZPOCET",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "229700.06"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.06"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": null
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Jedná se o aktualizaci IŽ vlivem posunu"
+				}
+			]
 		},
 		{
-			"id": "DA9106D849001EDBBFCBFD34AA554222", "supervisor": "group-PCNL-2021", "title": "Rekonstrukce Bonbonek", "description": "2021003881", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "2021003881"}, {"label": "Číslo SPP", "value": "229700.00"}, {"label": "Číslo výjimky", "value": ""}, {"label": "Popis předmětu plnění", "value": "Předmětem VŘ je realizace akce Rekonstru"}]
+			"id": "DA9106D849001EDBBFCBFD34AA554222",
+			"supervisor": "group-PCNL-PCNL",
+			"title": "Rekonstrukce Bonbonek",
+			"description": "2021003881",
+			"group": "PCNL PCNL",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "2021003881"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.00"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": ""
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Předmětem VŘ je realizace akce Rekonstru"
+				}
+			]
 		},
 		{
-			"id": "DA9106D849001EECB5A1AC19771D444F", "supervisor": "group-VR-VR", "title": "PTK Rekonstrukce Bonbonek", "description": "VR/0230008763", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "VR/0230008763"}, {"label": "Číslo SPP", "value": "229700.00"}, {"label": "Číslo výjimky", "value": null}, {"label": "Popis předmětu plnění", "value": "PTK k rekonstrukci Bonbonku a opravě stř"}]
+			"id": "DA9106D849001EECB5A1AC19771D444F",
+			"supervisor": "group-VR-VR",
+			"title": "PTK Rekonstrukce Bonbonek",
+			"description": "VR/0230008763",
+			"group": "VR VR",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "VR/0230008763"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.00"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": null
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "PTK k rekonstrukci Bonbonku a opravě stř"
+				}
+			]
 		},
 		{
-			"id": "DA9106D849001EDC80B064F46B305E20", "supervisor": "group-VR-VR", "title": "Rekonstrukce Bonbonek", "description": "VR/0229008616", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "VR/0229008616"}, {"label": "Číslo SPP", "value": "229700.00"}, {"label": "Číslo výjimky", "value": null}, {"label": "Popis předmětu plnění", "value": "Rekonstrukce Bonbonku a oprava střešního"}]
+			"id": "DA9106D849001EDC80B064F46B305E20",
+			"supervisor": "group-VR-VR",
+			"title": "Rekonstrukce Bonbonek",
+			"description": "VR/0229008616",
+			"group": "VR VR",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "VR/0229008616"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.00"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": null
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Rekonstrukce Bonbonku a oprava střešního"
+				}
+			]
 		},
 		{
-			"id": "2EACA7EB6F021EDE96922CBD32259F5F", "supervisor": "group-SML-SML", "title": "Rekonstrukce Bonbonek-servis", "description": "0228010159", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "0228010159"}, {"label": "Číslo SPP", "value": "501467.00"}, {"label": "Číslo výjimky", "value": null}, {"label": "Popis předmětu plnění", "value": "Servisní smlouva po dobu záruky k rekons"}]
+			"id": "2EACA7EB6F021EDE96922CBD32259F5F",
+			"supervisor": "group-SML-SML",
+			"title": "Rekonstrukce Bonbonek-servis",
+			"description": "0228010159",
+			"group": "SML SML",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "0228010159"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "501467.00"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": null
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Servisní smlouva po dobu záruky k rekons"
+				}
+			]
 		},
 		{
-			"id": "2EACA7EB6F021EDE96926867096EC025", "supervisor": "group-SML-SML", "title": "Rekonstrukce Bonbonek-servis posuv.dveří", "description": "0228010160", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "0228010160"}, {"label": "Číslo SPP", "value": "501467.00"}, {"label": "Číslo výjimky", "value": null}, {"label": "Popis předmětu plnění", "value": "Servisní smlouva po dobu záruky k rekons"}]
+			"id": "2EACA7EB6F021EDE96926867096EC025",
+			"supervisor": "group-SML-SML",
+			"title": "Rekonstrukce Bonbonek-servis posuv.dveří",
+			"description": "0228010160",
+			"group": "SML SML",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "0228010160"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "501467.00"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": null
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Servisní smlouva po dobu záruky k rekons"
+				}
+			]
 		},
 		{
-			"id": "2EACA7EB6F021EDE9689E9E3BF7E165F", "supervisor": "group-SML-SML", "title": "Rekonstrukce Bonbonek", "description": "0228010157", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "0228010157"}, {"label": "Číslo SPP", "value": "501467.00"}, {"label": "Číslo výjimky", "value": null}, {"label": "Popis předmětu plnění", "value": "Smlouva o dílo na rekonstrukci Bonbonku"}]
+			"id": "2EACA7EB6F021EDE9689E9E3BF7E165F",
+			"supervisor": "group-SML-SML",
+			"title": "Rekonstrukce Bonbonek",
+			"description": "0228010157",
+			"group": "SML SML",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "0228010157"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "501467.00"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": null
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Smlouva o dílo na rekonstrukci Bonbonku"
+				}
+			]
 		},
 		{
-			"id": "2EACA7EB6F021EEE9692767D5076DA55", "supervisor": "group-SML-SML", "title": "Rekonstrukce Bonbonek-servis výtahů", "description": "0228010161", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "0228010161"}, {"label": "Číslo SPP", "value": "501467.00"}, {"label": "Číslo výjimky", "value": null}, {"label": "Popis předmětu plnění", "value": "Servisní smlouva po dobu záruky k rekons"}]
+			"id": "2EACA7EB6F021EEE9692767D5076DA55",
+			"supervisor": "group-SML-SML",
+			"title": "Rekonstrukce Bonbonek-servis výtahů",
+			"description": "0228010161",
+			"group": "SML SML",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "0228010161"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "501467.00"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": null
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Servisní smlouva po dobu záruky k rekons"
+				}
+			]
 		},
 		{
-			"id": "DA910693144F1EDFA2D96F858E1FC959", "supervisor": "2EACA7EB6F021EEE9692767D5076DA55", "title": "Test", "description": "000138", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "000138"}, {"label": "Číslo SPP", "value": null}, {"label": "Číslo výjimky", "value": null}, {"label": "Popis předmětu plnění", "value": null}]
+			"id": "DA910693144F1EDFA2D96F858E1FC959",
+			"supervisor": "2EACA7EB6F021EEE9692767D5076DA55",
+			"title": "Test",
+			"description": "000138",
+			"group": "ZFS ZFS",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "000138"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": null
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": null
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": null
+				}
+			]
 		},
 		{
-			"id": "DA9106D849001EDC94BE9BF2DAC7036B", "supervisor": "group-PCNL-2021", "title": "Rekonstrukce Bonbonek", "description": "2021004025", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "2021004025"}, {"label": "Číslo SPP", "value": "229700.00"}, {"label": "Číslo výjimky", "value": ""}, {"label": "Popis předmětu plnění", "value": "Jedná se o aktualizaci IŽ vlivem posunu"}]
+			"id": "DA9106D849001EDC94BE9BF2DAC7036B",
+			"supervisor": "group-PCNL-PCNL",
+			"title": "Rekonstrukce Bonbonek",
+			"description": "2021004025",
+			"group": "PCNL PCNL",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "2021004025"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.00"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": ""
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Jedná se o aktualizaci IŽ vlivem posunu"
+				}
+			]
 		},
 		{
-			"id": "DA9106D849001EDA8CD83C5C99BC8009", "supervisor": "group-PCNL-2020", "title": "Rekonstrukce Bonbonek - Konzultanti", "description": "2020002928", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "2020002928"}, {"label": "Číslo SPP", "value": "229700.00"}, {"label": "Číslo výjimky", "value": ""}, {"label": "Popis předmětu plnění", "value": "Předběžná tržní konzultace pro vyjasnění"}]
+			"id": "DA9106D849001EDA8CD83C5C99BC8009",
+			"supervisor": "group-PCNL-PCNL",
+			"title": "Rekonstrukce Bonbonek - Konzultanti",
+			"description": "2020002928",
+			"group": "PCNL PCNL",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "2020002928"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.00"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": ""
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Předběžná tržní konzultace pro vyjasnění"
+				}
+			]
 		},
 		{
-			"id": "DA9106D849001EDA8CDAB27DC2B7406D", "supervisor": "group-VR-VR", "title": "PTK_Rekonstrukce Bonbonek - Konzultanti", "description": "VR/0227008158", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "VR/0227008158"}, {"label": "Číslo SPP", "value": "229700.00"}, {"label": "Číslo výjimky", "value": null}, {"label": "Popis předmětu plnění", "value": "Předběžná tržní konzultace pro vyjasnění"}]
+			"id": "DA9106D849001EDA8CDAB27DC2B7406D",
+			"supervisor": "group-VR-VR",
+			"title": "PTK_Rekonstrukce Bonbonek - Konzultanti",
+			"description": "VR/0227008158",
+			"group": "VR VR",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "VR/0227008158"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.00"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": null
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Předběžná tržní konzultace pro vyjasnění"
+				}
+			]
 		},
 		{
-			"id": "DA910363B20C1EDA80BF4391579F5C95", "supervisor": "group-PCNL-2019", "title": "Žádost o dotaci - \"Bonbónek\"", "description": "2019002764", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "2019002764"}, {"label": "Číslo SPP", "value": "229700.00"}, {"label": "Číslo výjimky", "value": ""}, {"label": "Popis předmětu plnění", "value": "Letiště Praha a.s. se zájmem naplňování"}]
+			"id": "DA910363B20C1EDA80BF4391579F5C95",
+			"supervisor": "group-PCNL-PCNL",
+			"title": "Žádost o dotaci - \"Bonbónek\"",
+			"description": "2019002764",
+			"group": "PCNL PCNL",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "2019002764"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.00"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": ""
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Letiště Praha a.s. se zájmem naplňování"
+				}
+			]
 		},
 		{
-			"id": "DA910363B20C1EDA82BEA02B26A75815", "supervisor": "DA9106D849001EDA8CD83C5C99BC8009", "title": "Konzultant - dotace \"Bonbónek\"", "description": "VR/0227008102", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "VR/0227008102"}, {"label": "Číslo SPP", "value": "229700.00"}, {"label": "Číslo výjimky", "value": null}, {"label": "Popis předmětu plnění", "value": "Záměrem Letiště Praha se zájmem naplňová"}]
+			"id": "DA910363B20C1EDA82BEA02B26A75815",
+			"supervisor": "DA9106D849001EDA8CD83C5C99BC8009",
+			"title": "Konzultant - dotace \"Bonbónek\"",
+			"description": "VR/0227008102",
+			"group": "VR VR",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "VR/0227008102"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.00"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": null
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Záměrem Letiště Praha se zájmem naplňová"
+				}
+			]
 		},
 		{
-			"id": "DA9106D849001EDAA589C77CCD430049", "supervisor": "group-SML-SML", "title": "Konzultant - dotace \"Bonbónek\"", "description": "0227007086", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "0227007086"}, {"label": "Číslo SPP", "value": "229700.00"}, {"label": "Číslo výjimky", "value": null}, {"label": "Popis předmětu plnění", "value": "Smlouva s vítězem poptávkového řízení VR"}]
+			"id": "DA9106D849001EDAA589C77CCD430049",
+			"supervisor": "group-SML-SML",
+			"title": "Konzultant - dotace \"Bonbónek\"",
+			"description": "0227007086",
+			"group": "SML SML",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "0227007086"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.00"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": null
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Smlouva s vítězem poptávkového řízení VR"
+				}
+			]
 		},
 		{
-			"id": "DA9106D849001EDB8EDBD40AA56980DA", "supervisor": "group-SML-DODATEK", "title": "Dodatek 1 - konzultant dotace Bonbonek", "description": "0227007086", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "0227007086"}, {"label": "Číslo SPP", "value": "229700.00"}, {"label": "Číslo výjimky", "value": null}, {"label": "Popis předmětu plnění", "value": "Dodatkem č. 1 se mění pouze lhůty jednot"}]
+			"id": "DA9106D849001EDB8EDBD40AA56980DA",
+			"supervisor": "group-SML-DODATEK",
+			"title": "Dodatek 1 - konzultant dotace Bonbonek",
+			"description": "0227007086",
+			"group": "SML DODATEK",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "0227007086"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.00"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": null
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Dodatkem č. 1 se mění pouze lhůty jednot"
+				}
+			]
 		},
 		{
-			"id": "DA910363B20C1EE8B394A482A05215AB", "supervisor": "group-IZ-PODAKCE", "title": "Rekonstrukce Bonbonek", "description": "229700.01", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "229700.01"}, {"label": "Číslo SPP", "value": "229700.01"}, {"label": "Číslo výjimky", "value": null}, {"label": "Popis předmětu plnění", "value": "Předmětem investičního záměru je pořízen"}]
+			"id": "DA910363B20C1EE8B394A482A05215AB",
+			"supervisor": "group-IZ-PODAKCE",
+			"title": "Rekonstrukce Bonbonek",
+			"description": "229700.01",
+			"group": "IZ PODAKCE",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "229700.01"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.01"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": null
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Předmětem investičního záměru je pořízen"
+				}
+			]
 		},
 		{
-			"id": "DA910363B20C1ED990977E5EAED55DE0", "supervisor": "group-IZ-PODAKCE", "title": "Rekonstrukce Bonbonek", "description": "229700.03", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "229700.03"}, {"label": "Číslo SPP", "value": "229700.03"}, {"label": "Číslo výjimky", "value": null}, {"label": "Popis předmětu plnění", "value": "Podakce 22970. Předmětem IŽ je zpracován"}]
+			"id": "DA910363B20C1ED990977E5EAED55DE0",
+			"supervisor": "group-IZ-PODAKCE",
+			"title": "Rekonstrukce Bonbonek",
+			"description": "229700.03",
+			"group": "IZ PODAKCE",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "229700.03"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.03"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": null
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Podakce 22970. Předmětem IŽ je zpracován"
+				}
+			]
 		},
 		{
-			"id": "DA9106D849001EEA86F26E166602CFA5", "supervisor": "group-PCNL-2018", "title": "", "description": "2018001781", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "2018001781"}, {"label": "Číslo SPP", "value": ""}, {"label": "Číslo výjimky", "value": ""}, {"label": "Popis předmětu plnění", "value": ""}]
+			"id": "DA9106D849001EEA86F26E166602CFA5",
+			"supervisor": "group-PCNL-PCNL",
+			"title": "",
+			"description": "2018001781",
+			"group": "PCNL PCNL",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "2018001781"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": ""
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": ""
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": ""
+				}
+			]
 		},
 		{
-			"id": "DA9106D849001EEA86F26E16661A8FA5", "supervisor": "group-PCNL-2019", "title": "", "description": "2019001792", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "2019001792"}, {"label": "Číslo SPP", "value": ""}, {"label": "Číslo výjimky", "value": ""}, {"label": "Popis předmětu plnění", "value": ""}]
+			"id": "DA9106D849001EEA86F26E16661A8FA5",
+			"supervisor": "group-PCNL-PCNL",
+			"title": "",
+			"description": "2019001792",
+			"group": "PCNL PCNL",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "2019001792"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": ""
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": ""
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": ""
+				}
+			]
 		},
 		{
-			"id": "DA910363B20C1ED9A1ED6E75F2C6CA42", "supervisor": "group-IZ-PODAKCE", "title": "Rekonstrukce Bonbonek", "description": "229700.04", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "229700.04"}, {"label": "Číslo SPP", "value": "229700.04"}, {"label": "Číslo výjimky", "value": null}, {"label": "Popis předmětu plnění", "value": "Předmětem dodatku pro rok 2020 je pokrač"}]
+			"id": "DA910363B20C1ED9A1ED6E75F2C6CA42",
+			"supervisor": "group-IZ-PODAKCE",
+			"title": "Rekonstrukce Bonbonek",
+			"description": "229700.04",
+			"group": "IZ PODAKCE",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "229700.04"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.04"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": null
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Předmětem dodatku pro rok 2020 je pokrač"
+				}
+			]
 		},
 		{
-			"id": "DA9106D849001EDA99EEF39A8648C9AD", "supervisor": "group-IZ-DODATEK", "title": "Rekonstrukce Bonbonek", "description": "229700.04", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "229700.04"}, {"label": "Číslo SPP", "value": "229700.04"}, {"label": "Číslo výjimky", "value": null}, {"label": "Popis předmětu plnění", "value": "Předmětem dodatku pro roky 2020 - 2023 j"}]
+			"id": "DA9106D849001EDA99EEF39A8648C9AD",
+			"supervisor": "group-IZ-DODATEK",
+			"title": "Rekonstrukce Bonbonek",
+			"description": "229700.04",
+			"group": "IZ DODATEK",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "229700.04"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.04"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": null
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Předmětem dodatku pro roky 2020 - 2023 j"
+				}
+			]
 		},
 		{
-			"id": "DA9106D849001EEBA4C05C42E9C091F5", "supervisor": "group-PCNL-2021", "title": "Rekonstrukce Bonbonek", "description": "2021003672", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "2021003672"}, {"label": "Číslo SPP", "value": "229700.04"}, {"label": "Číslo výjimky", "value": ""}, {"label": "Popis předmětu plnění", "value": "Předmětem PCNL je dodatek č.2 smlouvy „S"}]
+			"id": "DA9106D849001EEBA4C05C42E9C091F5",
+			"supervisor": "group-PCNL-PCNL",
+			"title": "Rekonstrukce Bonbonek",
+			"description": "2021003672",
+			"group": "PCNL PCNL",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "2021003672"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.04"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": ""
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Předmětem PCNL je dodatek č.2 smlouvy „S"
+				}
+			]
 		},
 		{
-			"id": "DA9106D849001EEC89A900173A12503B", "supervisor": "group-PCNL-2021", "title": "Rekonstrukce Bonbonek", "description": "2021003943", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "2021003943"}, {"label": "Číslo SPP", "value": "229700.04"}, {"label": "Číslo výjimky", "value": ""}, {"label": "Popis předmětu plnění", "value": "Dohoda o narovnání SaT"}]
+			"id": "DA9106D849001EEC89A900173A12503B",
+			"supervisor": "group-PCNL-PCNL",
+			"title": "Rekonstrukce Bonbonek",
+			"description": "2021003943",
+			"group": "PCNL PCNL",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "2021003943"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.04"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": ""
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Dohoda o narovnání SaT"
+				}
+			]
 		},
 		{
-			"id": "DA9106D849001EEC89B57B313A2B8BC4", "supervisor": "group-SML-SML", "title": "Dohoda o narovnání", "description": "0230008337", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "0230008337"}, {"label": "Číslo SPP", "value": "229700.04"}, {"label": "Číslo výjimky", "value": null}, {"label": "Popis předmětu plnění", "value": "Dohoda o narovnání k ev. č. Smlouvy Obje"}]
+			"id": "DA9106D849001EEC89B57B313A2B8BC4",
+			"supervisor": "group-SML-SML",
+			"title": "Dohoda o narovnání",
+			"description": "0230008337",
+			"group": "SML SML",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "0230008337"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.04"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": null
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Dohoda o narovnání k ev. č. Smlouvy Obje"
+				}
+			]
 		},
 		{
-			"id": "DA9106D849001EDD88C47F1BD560401A", "supervisor": "group-PCNL-2022", "title": "Rekonstrukce Bonbonek", "description": "2022004399", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "2022004399"}, {"label": "Číslo SPP", "value": "229700.04"}, {"label": "Číslo výjimky", "value": ""}, {"label": "Popis předmětu plnění", "value": "Předmětem dodatku č.2 k SoD je zpracován"}]
+			"id": "DA9106D849001EDD88C47F1BD560401A",
+			"supervisor": "group-PCNL-PCNL",
+			"title": "Rekonstrukce Bonbonek",
+			"description": "2022004399",
+			"group": "PCNL PCNL",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "2022004399"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.04"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": ""
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Předmětem dodatku č.2 k SoD je zpracován"
+				}
+			]
 		},
 		{
-			"id": "DA9106D849001EDDB3A785D5A0984028", "supervisor": "group-PCNL-2023", "title": "Rekonstrukce Bonbonek - PTK Nábytek", "description": "2023004730", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "2023004730"}, {"label": "Číslo SPP", "value": "229700.04"}, {"label": "Číslo výjimky", "value": ""}, {"label": "Popis předmětu plnění", "value": "Předmětem plnění je vypsání Předběžných"}]
+			"id": "DA9106D849001EDDB3A785D5A0984028",
+			"supervisor": "group-PCNL-PCNL",
+			"title": "Rekonstrukce Bonbonek - PTK Nábytek",
+			"description": "2023004730",
+			"group": "PCNL PCNL",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "2023004730"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.04"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": ""
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Předmětem plnění je vypsání Předběžných"
+				}
+			]
 		},
 		{
-			"id": "DA9106D849001EDDB68A643A22910035", "supervisor": "DA910363B20C1ED9A1ED6E75F2C6CA42", "title": "PTK „Dodávka nábytku–Bonbon“", "description": "VR/0230008957", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "VR/0230008957"}, {"label": "Číslo SPP", "value": "229700.04"}, {"label": "Číslo výjimky", "value": null}, {"label": "Popis předmětu plnění", "value": "Předmětem plnění je vypsání Předběžných"}]
+			"id": "DA9106D849001EDDB68A643A22910035",
+			"supervisor": "DA910363B20C1ED9A1ED6E75F2C6CA42",
+			"title": "PTK „Dodávka nábytku–Bonbon“",
+			"description": "VR/0230008957",
+			"group": "VR VR",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "VR/0230008957"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.04"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": null
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Předmětem plnění je vypsání Předběžných"
+				}
+			]
 		},
 		{
-			"id": "DA9106D849001EDABDE69D7C08B6428F", "supervisor": "group-PCNL-2020", "title": "Rekonstrukce Bonbonek", "description": "2020003340", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "2020003340"}, {"label": "Číslo SPP", "value": "229700.04"}, {"label": "Číslo výjimky", "value": ""}, {"label": "Popis předmětu plnění", "value": "Předmětem dodatku pro roky 2020 - 2023 j"}]
+			"id": "DA9106D849001EDABDE69D7C08B6428F",
+			"supervisor": "group-PCNL-PCNL",
+			"title": "Rekonstrukce Bonbonek",
+			"description": "2020003340",
+			"group": "PCNL PCNL",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "2020003340"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.04"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": ""
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Předmětem dodatku pro roky 2020 - 2023 j"
+				}
+			]
 		},
 		{
-			"id": "DA9106D849001EDB8E94BBC2ECC21E01", "supervisor": "group-PCNL-2020", "title": "Rekonstrukce Bonbonek-dotace_dodatek1", "description": "2020003488", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "2020003488"}, {"label": "Číslo SPP", "value": "229700.04"}, {"label": "Číslo výjimky", "value": ""}, {"label": "Popis předmětu plnění", "value": "Změna lhůty dodání služby Přípravné fáze"}]
+			"id": "DA9106D849001EDB8E94BBC2ECC21E01",
+			"supervisor": "group-PCNL-PCNL",
+			"title": "Rekonstrukce Bonbonek-dotace_dodatek1",
+			"description": "2020003488",
+			"group": "PCNL PCNL",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "2020003488"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.04"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": ""
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Změna lhůty dodání služby Přípravné fáze"
+				}
+			]
 		},
 		{
-			"id": "DA9106D849001EDBA7ACC28CD4269B10", "supervisor": "group-PCNL-2021", "title": "Rekonstrukce Bonbonek", "description": "2021003694", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "2021003694"}, {"label": "Číslo SPP", "value": "229700.04"}, {"label": "Číslo výjimky", "value": ""}, {"label": "Popis předmětu plnění", "value": "Předmětem PCNL je požadavek na přípravu"}]
+			"id": "DA9106D849001EDBA7ACC28CD4269B10",
+			"supervisor": "group-PCNL-PCNL",
+			"title": "Rekonstrukce Bonbonek",
+			"description": "2021003694",
+			"group": "PCNL PCNL",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "2021003694"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.04"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": ""
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Předmětem PCNL je požadavek na přípravu"
+				}
+			]
 		},
 		{
-			"id": "DA9106D849001EEBA7BE1815AE8D5218", "supervisor": "DA9106D849001EDABDE69D7C08B6428F", "title": "Dopracování PD Administrativní budova T1", "description": "VR/0227008530", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "VR/0227008530"}, {"label": "Číslo SPP", "value": "229700.04"}, {"label": "Číslo výjimky", "value": null}, {"label": "Popis předmětu plnění", "value": "Pokračování projektových prací od stupně"}]
+			"id": "DA9106D849001EEBA7BE1815AE8D5218",
+			"supervisor": "DA9106D849001EDABDE69D7C08B6428F",
+			"title": "Dopracování PD Administrativní budova T1",
+			"description": "VR/0227008530",
+			"group": "VR VR",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "VR/0227008530"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.04"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": null
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Pokračování projektových prací od stupně"
+				}
+			]
 		},
 		{
-			"id": "DA9106D849001EDBB18840DE65808041", "supervisor": "group-SML-SML", "title": "Dopracování PD Administrativní budova T1", "description": "0227008082", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "0227008082"}, {"label": "Číslo SPP", "value": "229700.04"}, {"label": "Číslo výjimky", "value": null}, {"label": "Popis předmětu plnění", "value": "Pokračování projektových prací od stupně"}]
+			"id": "DA9106D849001EDBB18840DE65808041",
+			"supervisor": "group-SML-SML",
+			"title": "Dopracování PD Administrativní budova T1",
+			"description": "0227008082",
+			"group": "SML SML",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "0227008082"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.04"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": null
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Pokračování projektových prací od stupně"
+				}
+			]
 		},
 		{
-			"id": "2EACA7EB6F021EDF8AC89BA5F65D4073", "supervisor": "group-SML-DODATEK", "title": "D5_Dopracování PD Admin. budova T1", "description": "0227008082", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "0227008082"}, {"label": "Číslo SPP", "value": "229700.04"}, {"label": "Číslo výjimky", "value": null}, {"label": "Popis předmětu plnění", "value": "Dodatek č. 5 ke smlouvě na vypracování p"}]
+			"id": "2EACA7EB6F021EDF8AC89BA5F65D4073",
+			"supervisor": "group-SML-DODATEK",
+			"title": "D5_Dopracování PD Admin. budova T1",
+			"description": "0227008082",
+			"group": "SML DODATEK",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "0227008082"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.04"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": null
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Dodatek č. 5 ke smlouvě na vypracování p"
+				}
+			]
 		},
 		{
-			"id": "2EACA7EB6F021EDEB2B72B9CA94DD1A8", "supervisor": "group-SML-DODATEK", "title": "D4_Dopracování PD Admin. budova T1", "description": "0227008082", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "0227008082"}, {"label": "Číslo SPP", "value": "229700.04"}, {"label": "Číslo výjimky", "value": null}, {"label": "Popis předmětu plnění", "value": "Dodatek č. 3 ke smlouvě na vypracování p"}]
+			"id": "2EACA7EB6F021EDEB2B72B9CA94DD1A8",
+			"supervisor": "group-SML-DODATEK",
+			"title": "D4_Dopracování PD Admin. budova T1",
+			"description": "0227008082",
+			"group": "SML DODATEK",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "0227008082"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.04"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": null
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Dodatek č. 3 ke smlouvě na vypracování p"
+				}
+			]
 		},
 		{
-			"id": "2EACA7EB6F021EDDBCDE93A86944C23D", "supervisor": "group-SML-DODATEK", "title": "D3_Dopracování PD Admin. budova T1", "description": "0227008082", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "0227008082"}, {"label": "Číslo SPP", "value": "229700.04"}, {"label": "Číslo výjimky", "value": null}, {"label": "Popis předmětu plnění", "value": "Dodatek č. 3 ke smlouvě na vypracování p"}]
+			"id": "2EACA7EB6F021EDDBCDE93A86944C23D",
+			"supervisor": "group-SML-DODATEK",
+			"title": "D3_Dopracování PD Admin. budova T1",
+			"description": "0227008082",
+			"group": "SML DODATEK",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "0227008082"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.04"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": null
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Dodatek č. 3 ke smlouvě na vypracování p"
+				}
+			]
 		},
 		{
-			"id": "DA9106D849001EDD89A9357D34DF803C", "supervisor": "group-SML-DODATEK", "title": "D2_Dopracování PD Admin. budova T1", "description": "0227008082", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "0227008082"}, {"label": "Číslo SPP", "value": "229700.04"}, {"label": "Číslo výjimky", "value": null}, {"label": "Popis předmětu plnění", "value": "Dodatek č. 2 ke smlouvě na vypracování p"}]
+			"id": "DA9106D849001EDD89A9357D34DF803C",
+			"supervisor": "group-SML-DODATEK",
+			"title": "D2_Dopracování PD Admin. budova T1",
+			"description": "0227008082",
+			"group": "SML DODATEK",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "0227008082"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.04"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": null
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Dodatek č. 2 ke smlouvě na vypracování p"
+				}
+			]
 		},
 		{
-			"id": "DA9106D849001EDC958A8286F475838D", "supervisor": "group-SML-DODATEK", "title": "D1_Dopracování PD Admin. budova T1", "description": "0227008082", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "0227008082"}, {"label": "Číslo SPP", "value": "229700.04"}, {"label": "Číslo výjimky", "value": null}, {"label": "Popis předmětu plnění", "value": "Dodatek č. 1 ke smlouvě na vypracování p"}]
+			"id": "DA9106D849001EDC958A8286F475838D",
+			"supervisor": "group-SML-DODATEK",
+			"title": "D1_Dopracování PD Admin. budova T1",
+			"description": "0227008082",
+			"group": "SML DODATEK",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "0227008082"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.04"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": null
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Dodatek č. 1 ke smlouvě na vypracování p"
+				}
+			]
 		},
 		{
-			"id": "DA9106D849001EDBB0C08323AB184B19", "supervisor": "group-PCNL-2021", "title": "Rekonstrukce Bonbonek", "description": "2021003768", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "2021003768"}, {"label": "Číslo SPP", "value": "229700.04"}, {"label": "Číslo výjimky", "value": ""}, {"label": "Popis předmětu plnění", "value": "Předmětem dodatku pro roky 2020 - 2023 j"}]
+			"id": "DA9106D849001EDBB0C08323AB184B19",
+			"supervisor": "group-PCNL-PCNL",
+			"title": "Rekonstrukce Bonbonek",
+			"description": "2021003768",
+			"group": "PCNL PCNL",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "2021003768"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.04"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": ""
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Předmětem dodatku pro roky 2020 - 2023 j"
+				}
+			]
 		},
 		{
-			"id": "DA9106D849001EDBB0C088BD44E94050", "supervisor": "group-PCNL-2021", "title": "Jednostranné odstoupení od SoD na Zhotov", "description": "2021003769", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "2021003769"}, {"label": "Číslo SPP", "value": "229700.04"}, {"label": "Číslo výjimky", "value": ""}, {"label": "Popis předmětu plnění", "value": "Jednostranné odstoupení od SoD na Zhotov"}]
+			"id": "DA9106D849001EDBB0C088BD44E94050",
+			"supervisor": "group-PCNL-PCNL",
+			"title": "Jednostranné odstoupení od SoD na Zhotov",
+			"description": "2021003769",
+			"group": "PCNL PCNL",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "2021003769"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.04"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": ""
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Jednostranné odstoupení od SoD na Zhotov"
+				}
+			]
 		},
 		{
-			"id": "DA9106D849001EDBB0F3A88EF3CE0B0F", "supervisor": "group-PCNL-2021", "title": "Rekonstrukce Bonbonek", "description": "2021003774", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "2021003774"}, {"label": "Číslo SPP", "value": "229700.04"}, {"label": "Číslo výjimky", "value": ""}, {"label": "Popis předmětu plnění", "value": "Předmětem PCNL je Dohoda o zániku smlouv"}]
+			"id": "DA9106D849001EDBB0F3A88EF3CE0B0F",
+			"supervisor": "group-PCNL-PCNL",
+			"title": "Rekonstrukce Bonbonek",
+			"description": "2021003774",
+			"group": "PCNL PCNL",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "2021003774"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.04"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": ""
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Předmětem PCNL je Dohoda o zániku smlouv"
+				}
+			]
 		},
 		{
-			"id": "DA9106D849001EDBBCA23D26A2DA0014", "supervisor": "group-PCNL-2021", "title": "Rekonstrukce Bonbónu - PTK nábytek", "description": "2021003866", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "2021003866"}, {"label": "Číslo SPP", "value": "229700.04"}, {"label": "Číslo výjimky", "value": ""}, {"label": "Popis předmětu plnění", "value": "Předmětem je průzkum trhu pomocí tržní k"}]
+			"id": "DA9106D849001EDBBCA23D26A2DA0014",
+			"supervisor": "group-PCNL-PCNL",
+			"title": "Rekonstrukce Bonbónu - PTK nábytek",
+			"description": "2021003866",
+			"group": "PCNL PCNL",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "2021003866"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.04"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": ""
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Předmětem je průzkum trhu pomocí tržní k"
+				}
+			]
 		},
 		{
-			"id": "DA9106D849001EEBBD8BB4E1C8B81F68", "supervisor": "DA9106D849001EDA99EEF39A8648C9AD", "title": "PTK - rekonstrukce Bonbónu - nábytek", "description": "VR/0227008604", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "VR/0227008604"}, {"label": "Číslo SPP", "value": "229700.04"}, {"label": "Číslo výjimky", "value": null}, {"label": "Popis předmětu plnění", "value": "Předmětem je průzkum trhu pomocí tržní k"}]
+			"id": "DA9106D849001EEBBD8BB4E1C8B81F68",
+			"supervisor": "DA9106D849001EDA99EEF39A8648C9AD",
+			"title": "PTK - rekonstrukce Bonbónu - nábytek",
+			"description": "VR/0227008604",
+			"group": "VR VR",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "VR/0227008604"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.04"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": null
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Předmětem je průzkum trhu pomocí tržní k"
+				}
+			]
 		},
 		{
-			"id": "2EACA7EB6F021EDDBAE378E3264D4215", "supervisor": "group-PCNL-2023", "title": "Rekonstrukce Bonbonek", "description": "2023004790", "status": "ContractInformation",
-			"attributes": [{"label": "Číslo smlouvy", "value": "2023004790"}, {"label": "Číslo SPP", "value": "229700.04"}, {"label": "Číslo výjimky", "value": ""}, {"label": "Popis předmětu plnění", "value": "Předmětem dodatku jsou projekční víceprá"}]
+			"id": "2EACA7EB6F021EDDBAE378E3264D4215",
+			"supervisor": "group-PCNL-PCNL",
+			"title": "Rekonstrukce Bonbonek",
+			"description": "2023004790",
+			"group": "PCNL PCNL",
+			"status": "ContractInformation",
+			"attributes": [
+				{
+					"label": "Číslo smlouvy",
+					"value": "2023004790"
+				},
+				{
+					"label": "Číslo SPP",
+					"value": "229700.04"
+				},
+				{
+					"label": "Číslo výjimky",
+					"value": ""
+				},
+				{
+					"label": "Popis předmětu plnění",
+					"value": "Předmětem dodatku jsou projekční víceprá"
+				}
+			]
 		}
 	],
 	"lines": [
-		{ "from": "DA910363B20C1EE8B394A345501815AB", "to": "group-IZ-ROZPOCET" },
-		{ "from": "DA910363B20C1EE8B394A345501815AB", "to": "group-PCNL-PCNL" },
-		{ "from": "group-PCNL-PCNL", "to": "group-PCNL-2018" },
-		{ "from": "group-PCNL-PCNL", "to": "group-PCNL-2019" },
-		{ "from": "group-PCNL-PCNL", "to": "group-PCNL-2020" },
-		{ "from": "group-PCNL-PCNL", "to": "group-PCNL-2021" },
-		{ "from": "group-PCNL-PCNL", "to": "group-PCNL-2022" },
-		{ "from": "group-PCNL-PCNL", "to": "group-PCNL-2023" },
-		{ "from": "DA9106D849001EDBBFCBFD34AA554222", "to": "group-VR-VR" },
-		{ "from": "DA9106D849001EEBA1E2B85749DB924C", "to": "group-SML-SML" },
-		{ "from": "DA910363B20C1EE8B394A345501815AB", "to": "group-IZ-PODAKCE" },
-		{ "from": "DA910363B20C1ED9A1ED6E75F2C6CA42", "to": "group-IZ-DODATEK" },
-		{ "from": "DA9106D849001EDAA589C77CCD430049", "to": "group-SML-DODATEK" },
-		{ "from": "group-IZ-ROZPOCET", "to": "2EACA7EB6F021EEE89A76D9CC1E54652" },
-		{ "from": "group-IZ-ROZPOCET", "to": "2EACA7EB6F021EEE82B6E833F8BF1967" },
-		{ "from": "group-PCNL-2023", "to": "2EACA7EB6F021EDE91C8F71BD1AEC642" },
-		{ "from": "DA9106D849001EDBBFCBFD34AA554222", "to": "2EACA7EB6F021EEE94815917B5D28568" },
-		{ "from": "group-PCNL-2021", "to": "DA9106D849001EEBA1E2B85749DB924C" },
-		{ "from": "group-SML-SML", "to": "DA9106D849001EEBA1E5A345E08189D9" },
-		{ "from": "group-SML-SML", "to": "DA9106D849001EEBA3C5E5394624D1EE" },
-		{ "from": "group-IZ-ROZPOCET", "to": "DA9106D849001EDD96B6BD027BE1021C" },
-		{ "from": "group-PCNL-2021", "to": "DA9106D849001EDBBFCBFD34AA554222" },
-		{ "from": "group-VR-VR", "to": "DA9106D849001EECB5A1AC19771D444F" },
-		{ "from": "group-VR-VR", "to": "DA9106D849001EDC80B064F46B305E20" },
-		{ "from": "group-SML-SML", "to": "2EACA7EB6F021EDE96922CBD32259F5F" },
-		{ "from": "group-SML-SML", "to": "2EACA7EB6F021EDE96926867096EC025" },
-		{ "from": "group-SML-SML", "to": "2EACA7EB6F021EDE9689E9E3BF7E165F" },
-		{ "from": "group-SML-SML", "to": "2EACA7EB6F021EEE9692767D5076DA55" },
-		{ "from": "2EACA7EB6F021EEE9692767D5076DA55", "to": "DA910693144F1EDFA2D96F858E1FC959" },
-		{ "from": "group-PCNL-2021", "to": "DA9106D849001EDC94BE9BF2DAC7036B" },
-		{ "from": "group-PCNL-2020", "to": "DA9106D849001EDA8CD83C5C99BC8009" },
-		{ "from": "group-VR-VR", "to": "DA9106D849001EDA8CDAB27DC2B7406D" },
-		{ "from": "group-PCNL-2019", "to": "DA910363B20C1EDA80BF4391579F5C95" },
-		{ "from": "DA9106D849001EDA8CD83C5C99BC8009", "to": "DA910363B20C1EDA82BEA02B26A75815" },
-		{ "from": "group-SML-SML", "to": "DA9106D849001EDAA589C77CCD430049" },
-		{ "from": "group-SML-DODATEK", "to": "DA9106D849001EDB8EDBD40AA56980DA" },
-		{ "from": "group-IZ-PODAKCE", "to": "DA910363B20C1EE8B394A482A05215AB" },
-		{ "from": "group-IZ-PODAKCE", "to": "DA910363B20C1ED990977E5EAED55DE0" },
-		{ "from": "group-PCNL-2018", "to": "DA9106D849001EEA86F26E166602CFA5" },
-		{ "from": "group-PCNL-2019", "to": "DA9106D849001EEA86F26E16661A8FA5" },
-		{ "from": "group-IZ-PODAKCE", "to": "DA910363B20C1ED9A1ED6E75F2C6CA42" },
-		{ "from": "group-IZ-DODATEK", "to": "DA9106D849001EDA99EEF39A8648C9AD" },
-		{ "from": "group-PCNL-2021", "to": "DA9106D849001EEBA4C05C42E9C091F5" },
-		{ "from": "group-PCNL-2021", "to": "DA9106D849001EEC89A900173A12503B" },
-		{ "from": "group-SML-SML", "to": "DA9106D849001EEC89B57B313A2B8BC4" },
-		{ "from": "group-PCNL-2022", "to": "DA9106D849001EDD88C47F1BD560401A" },
-		{ "from": "group-PCNL-2023", "to": "DA9106D849001EDDB3A785D5A0984028" },
-		{ "from": "DA910363B20C1ED9A1ED6E75F2C6CA42", "to": "DA9106D849001EDDB68A643A22910035" },
-		{ "from": "group-PCNL-2020", "to": "DA9106D849001EDABDE69D7C08B6428F" },
-		{ "from": "group-PCNL-2020", "to": "DA9106D849001EDB8E94BBC2ECC21E01" },
-		{ "from": "group-PCNL-2021", "to": "DA9106D849001EDBA7ACC28CD4269B10" },
-		{ "from": "DA9106D849001EDABDE69D7C08B6428F", "to": "DA9106D849001EEBA7BE1815AE8D5218" },
-		{ "from": "group-SML-SML", "to": "DA9106D849001EDBB18840DE65808041" },
-		{ "from": "group-SML-DODATEK", "to": "2EACA7EB6F021EDF8AC89BA5F65D4073" },
-		{ "from": "group-SML-DODATEK", "to": "2EACA7EB6F021EDEB2B72B9CA94DD1A8" },
-		{ "from": "group-SML-DODATEK", "to": "2EACA7EB6F021EDDBCDE93A86944C23D" },
-		{ "from": "group-SML-DODATEK", "to": "DA9106D849001EDD89A9357D34DF803C" },
-		{ "from": "group-SML-DODATEK", "to": "DA9106D849001EDC958A8286F475838D" },
-		{ "from": "group-PCNL-2021", "to": "DA9106D849001EDBB0C08323AB184B19" },
-		{ "from": "group-PCNL-2021", "to": "DA9106D849001EDBB0C088BD44E94050" },
-		{ "from": "group-PCNL-2021", "to": "DA9106D849001EDBB0F3A88EF3CE0B0F" },
-		{ "from": "group-PCNL-2021", "to": "DA9106D849001EDBBCA23D26A2DA0014" },
-		{ "from": "DA9106D849001EDA99EEF39A8648C9AD", "to": "DA9106D849001EEBBD8BB4E1C8B81F68" },
-		{ "from": "group-PCNL-2023", "to": "2EACA7EB6F021EDDBAE378E3264D4215" }
+		{
+			"from": "DA910363B20C1EE8B394A345501815AB",
+			"to": "group-IZ-ROZPOCET"
+		},
+		{
+			"from": "DA910363B20C1EE8B394A345501815AB",
+			"to": "group-PCNL-PCNL"
+		},
+		{
+			"from": "DA9106D849001EDBBFCBFD34AA554222",
+			"to": "group-VR-VR"
+		},
+		{
+			"from": "DA9106D849001EEBA1E2B85749DB924C",
+			"to": "group-SML-SML"
+		},
+		{
+			"from": "DA910363B20C1EE8B394A345501815AB",
+			"to": "group-IZ-PODAKCE"
+		},
+		{
+			"from": "DA910363B20C1ED9A1ED6E75F2C6CA42",
+			"to": "group-IZ-DODATEK"
+		},
+		{
+			"from": "DA9106D849001EDAA589C77CCD430049",
+			"to": "group-SML-DODATEK"
+		},
+		{
+			"from": "group-IZ-ROZPOCET",
+			"to": "2EACA7EB6F021EEE89A76D9CC1E54652"
+		},
+		{
+			"from": "group-IZ-ROZPOCET",
+			"to": "2EACA7EB6F021EEE82B6E833F8BF1967"
+		},
+		{
+			"from": "group-PCNL-PCNL",
+			"to": "2EACA7EB6F021EDE91C8F71BD1AEC642"
+		},
+		{
+			"from": "DA9106D849001EDBBFCBFD34AA554222",
+			"to": "2EACA7EB6F021EEE94815917B5D28568"
+		},
+		{
+			"from": "group-PCNL-PCNL",
+			"to": "DA9106D849001EEBA1E2B85749DB924C"
+		},
+		{
+			"from": "group-SML-SML",
+			"to": "DA9106D849001EEBA1E5A345E08189D9"
+		},
+		{
+			"from": "group-SML-SML",
+			"to": "DA9106D849001EEBA3C5E5394624D1EE"
+		},
+		{
+			"from": "group-IZ-ROZPOCET",
+			"to": "DA9106D849001EDD96B6BD027BE1021C"
+		},
+		{
+			"from": "group-PCNL-PCNL",
+			"to": "DA9106D849001EDBBFCBFD34AA554222"
+		},
+		{
+			"from": "group-VR-VR",
+			"to": "DA9106D849001EECB5A1AC19771D444F"
+		},
+		{
+			"from": "group-VR-VR",
+			"to": "DA9106D849001EDC80B064F46B305E20"
+		},
+		{
+			"from": "group-SML-SML",
+			"to": "2EACA7EB6F021EDE96922CBD32259F5F"
+		},
+		{
+			"from": "group-SML-SML",
+			"to": "2EACA7EB6F021EDE96926867096EC025"
+		},
+		{
+			"from": "group-SML-SML",
+			"to": "2EACA7EB6F021EDE9689E9E3BF7E165F"
+		},
+		{
+			"from": "group-SML-SML",
+			"to": "2EACA7EB6F021EEE9692767D5076DA55"
+		},
+		{
+			"from": "2EACA7EB6F021EEE9692767D5076DA55",
+			"to": "DA910693144F1EDFA2D96F858E1FC959"
+		},
+		{
+			"from": "group-PCNL-PCNL",
+			"to": "DA9106D849001EDC94BE9BF2DAC7036B"
+		},
+		{
+			"from": "group-PCNL-PCNL",
+			"to": "DA9106D849001EDA8CD83C5C99BC8009"
+		},
+		{
+			"from": "group-VR-VR",
+			"to": "DA9106D849001EDA8CDAB27DC2B7406D"
+		},
+		{
+			"from": "group-PCNL-PCNL",
+			"to": "DA910363B20C1EDA80BF4391579F5C95"
+		},
+		{
+			"from": "DA9106D849001EDA8CD83C5C99BC8009",
+			"to": "DA910363B20C1EDA82BEA02B26A75815"
+		},
+		{
+			"from": "group-SML-SML",
+			"to": "DA9106D849001EDAA589C77CCD430049"
+		},
+		{
+			"from": "group-SML-DODATEK",
+			"to": "DA9106D849001EDB8EDBD40AA56980DA"
+		},
+		{
+			"from": "group-IZ-PODAKCE",
+			"to": "DA910363B20C1EE8B394A482A05215AB"
+		},
+		{
+			"from": "group-IZ-PODAKCE",
+			"to": "DA910363B20C1ED990977E5EAED55DE0"
+		},
+		{
+			"from": "group-PCNL-PCNL",
+			"to": "DA9106D849001EEA86F26E166602CFA5"
+		},
+		{
+			"from": "group-PCNL-PCNL",
+			"to": "DA9106D849001EEA86F26E16661A8FA5"
+		},
+		{
+			"from": "group-IZ-PODAKCE",
+			"to": "DA910363B20C1ED9A1ED6E75F2C6CA42"
+		},
+		{
+			"from": "group-IZ-DODATEK",
+			"to": "DA9106D849001EDA99EEF39A8648C9AD"
+		},
+		{
+			"from": "group-PCNL-PCNL",
+			"to": "DA9106D849001EEBA4C05C42E9C091F5"
+		},
+		{
+			"from": "group-PCNL-PCNL",
+			"to": "DA9106D849001EEC89A900173A12503B"
+		},
+		{
+			"from": "group-SML-SML",
+			"to": "DA9106D849001EEC89B57B313A2B8BC4"
+		},
+		{
+			"from": "group-PCNL-PCNL",
+			"to": "DA9106D849001EDD88C47F1BD560401A"
+		},
+		{
+			"from": "group-PCNL-PCNL",
+			"to": "DA9106D849001EDDB3A785D5A0984028"
+		},
+		{
+			"from": "DA910363B20C1ED9A1ED6E75F2C6CA42",
+			"to": "DA9106D849001EDDB68A643A22910035"
+		},
+		{
+			"from": "group-PCNL-PCNL",
+			"to": "DA9106D849001EDABDE69D7C08B6428F"
+		},
+		{
+			"from": "group-PCNL-PCNL",
+			"to": "DA9106D849001EDB8E94BBC2ECC21E01"
+		},
+		{
+			"from": "group-PCNL-PCNL",
+			"to": "DA9106D849001EDBA7ACC28CD4269B10"
+		},
+		{
+			"from": "DA9106D849001EDABDE69D7C08B6428F",
+			"to": "DA9106D849001EEBA7BE1815AE8D5218"
+		},
+		{
+			"from": "group-SML-SML",
+			"to": "DA9106D849001EDBB18840DE65808041"
+		},
+		{
+			"from": "group-SML-DODATEK",
+			"to": "2EACA7EB6F021EDF8AC89BA5F65D4073"
+		},
+		{
+			"from": "group-SML-DODATEK",
+			"to": "2EACA7EB6F021EDEB2B72B9CA94DD1A8"
+		},
+		{
+			"from": "group-SML-DODATEK",
+			"to": "2EACA7EB6F021EDDBCDE93A86944C23D"
+		},
+		{
+			"from": "group-SML-DODATEK",
+			"to": "DA9106D849001EDD89A9357D34DF803C"
+		},
+		{
+			"from": "group-SML-DODATEK",
+			"to": "DA9106D849001EDC958A8286F475838D"
+		},
+		{
+			"from": "group-PCNL-PCNL",
+			"to": "DA9106D849001EDBB0C08323AB184B19"
+		},
+		{
+			"from": "group-PCNL-PCNL",
+			"to": "DA9106D849001EDBB0C088BD44E94050"
+		},
+		{
+			"from": "group-PCNL-PCNL",
+			"to": "DA9106D849001EDBB0F3A88EF3CE0B0F"
+		},
+		{
+			"from": "group-PCNL-PCNL",
+			"to": "DA9106D849001EDBBCA23D26A2DA0014"
+		},
+		{
+			"from": "DA9106D849001EDA99EEF39A8648C9AD",
+			"to": "DA9106D849001EEBBD8BB4E1C8B81F68"
+		},
+		{
+			"from": "group-PCNL-PCNL",
+			"to": "2EACA7EB6F021EDDBAE378E3264D4215"
+		}
+	],
+	"groups": [
+		{
+			"key": "IZ CREATE",
+			"title": "Investiční záměr - Založení"
+		},
+		{
+			"key": "IZ DODATEK",
+			"title": "Investiční záměr - Založení dodatku"
+		},
+		{
+			"key": "IZ PODAKCE",
+			"title": "Investiční záměr - Založení podakce"
+		},
+		{
+			"key": "IZ ROZPOCET",
+			"title": "Investiční záměr - Založení rozpočtu"
+		},
+		{
+			"key": "PCNL PCNL",
+			"title": "PCNL - Založení PCNL"
+		},
+		{
+			"key": "SML DODATEK",
+			"title": "Smlouva - Založení dodatku"
+		},
+		{
+			"key": "SML SML",
+			"title": "Smlouva - Založení smlouvy"
+		},
+		{
+			"key": "VR VR",
+			"title": "Výběrové řízení - Založení VŘ"
+		},
+		{
+			"key": "ZFS ZFS",
+			"title": "Změnový formulář - Založení změnového fo"
+		}
 	]
 }
