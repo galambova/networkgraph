@@ -25,6 +25,9 @@
         "async": true,
         "id": "graphView"
       },
+      "resourceRoots": {
+        "sap.suite.ui.commons.sample.NetworkGraphOrgChart": "./"
+    },
       "dependencies": {
         "minUI5Version": "1.120.0",
         "libs": {

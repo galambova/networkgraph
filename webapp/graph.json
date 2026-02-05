@@ -10,8 +10,7 @@
 		}],
 		"group": "IZ ROZPOCET",
 		"status": "ContractInformation",
-		"collapsed": true,
-		"link": "https://www.seznam.cz"
+		"collapsed": true
 	}, {
 		"id": "group-PCNL-PCNL",
 		"title": "PCNL - Založení PCNL",
@@ -23,8 +22,7 @@
 		}],
 		"group": "PCNL PCNL",
 		"status": "ContractInformation",
-		"collapsed": true,
-		"link": "https://www.seznam.cz"
+		"collapsed": true
 	}, {
 		"id": "group-VR-VR",
 		"title": "Výběrové řízení - Založení VŘ",
@@ -36,8 +34,7 @@
 		}],
 		"group": "VR VR",
 		"status": "ContractInactive",
-		"collapsed": true,
-		"link": "https://www.seznam.cz"
+		"collapsed": true
 	}, {
 		"id": "group-SML-SML",
 		"title": "Smlouva - Založení smlouvy",
@@ -49,8 +46,7 @@
 		}],
 		"group": "SML SML",
 		"status": "ContractInactive",
-		"collapsed": true,
-		"link": "https://www.seznam.cz"
+		"collapsed": true
 	}, {
 		"id": "group-IZ-PODAKCE",
 		"title": "Investiční záměr - Založení podakce",
@@ -62,8 +58,7 @@
 		}],
 		"group": "IZ PODAKCE",
 		"status": "ContractInformation",
-		"collapsed": true,
-		"link": "https://www.seznam.cz"
+		"collapsed": true
 	}, {
 		"id": "group-IZ-DODATEK",
 		"title": "Investiční záměr - Založení dodatku",
@@ -75,8 +70,7 @@
 		}],
 		"group": "IZ DODATEK",
 		"status": "ContractInformation",
-		"collapsed": true,
-		"link": "https://www.seznam.cz"
+		"collapsed": true
 	}, {
 		"id": "group-SML-DODATEK",
 		"title": "Smlouva - Založení dodatku",
@@ -88,11 +82,10 @@
 		}],
 		"group": "SML DODATEK",
 		"status": "ContractInactive",
-		"collapsed": true,
-		"link": "https://www.seznam.cz"
+		"collapsed": true
 	}, {
 		"id": "DA910363B20C1EE8B394A345501815AB",
-		"title": "Rekonstrukce Bonbonek",
+		"title": "229700.00 | Rekonstrukce Bonbonek",
 		"description": "229700.00",
 		"group": "IZ CREATE",
 		"status": "ContractSuccess",
@@ -108,12 +101,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Jedná se o aktualizaci IŽ vlivem posunu"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "2EACA7EB6F021EEE89A76D9CC1E54652",
 		"supervisor": "group-IZ-ROZPOCET",
-		"title": "Rekonstrukce Bonbonek",
+		"title": "229700.08 | Rekonstrukce Bonbonek",
 		"description": "229700.08",
 		"group": "IZ ROZPOCET",
 		"status": "ContractInformation",
@@ -129,12 +121,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Jedná se o aktualizaci IŽ vlivem posunu"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "2EACA7EB6F021EEE82B6E833F8BF1967",
 		"supervisor": "group-IZ-ROZPOCET",
-		"title": "Rekonstrukce Bonbonek",
+		"title": "229700.07 | Rekonstrukce Bonbonek",
 		"description": "229700.07",
 		"group": "IZ ROZPOCET",
 		"status": "ContractInformation",
@@ -150,12 +141,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Jedná se o aktualizaci IŽ vlivem posunu"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "2EACA7EB6F021EDE91C8F71BD1AEC642",
 		"supervisor": "group-PCNL-PCNL-aktivni",
-		"title": "Rámcová smlouva na výkon činnosti TDI",
+		"title": "2023004985 | Rámcová smlouva na výkon činnosti TDI",
 		"description": "2023004985",
 		"group": "PCNL PCNL",
 		"status": "ContractInformation",
@@ -171,12 +161,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Jedná se o VŘ na Dodavatele činnosti TDI"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "2EACA7EB6F021EEE94815917B5D28568",
 		"supervisor": "DA9106D849001EDBBFCBFD34AA554222",
-		"title": "Rámcová smlouva na výkon činnosti TDI",
+		"title": "VR/0227009062 | Rámcová smlouva na výkon činnosti TDI",
 		"description": "VR/0227009062",
 		"group": "VR VR",
 		"status": "ContractInactive",
@@ -192,12 +181,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Jedná se o VŘ na Dodavatele činnosti TDI"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "DA9106D849001EEBA1E2B85749DB924C",
 		"supervisor": "group-PCNL-PCNL-neaktivni",
-		"title": "Rekonstrukce Bonbonek",
+		"title": "2021003638 | Rekonstrukce Bonbonek",
 		"description": "2021003638",
 		"group": "PCNL PCNL",
 		"status": "ContractInactive",
@@ -213,12 +201,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Žádám o uzavření SMLOUVY O ZACHOVÁNÍ MLČ"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "DA9106D849001EEBA1E5A345E08189D9",
 		"supervisor": "group-SML-SML",
-		"title": "NDA k projektu PD Admin. budova T1",
+		"title": "0228007887 | NDA k projektu PD Admin. budova T1",
 		"description": "0228007887",
 		"group": "SML SML",
 		"status": "ContractInactive",
@@ -234,12 +221,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "NDA k projektu PD Administrativní budova"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "DA9106D849001EEBA3C5E5394624D1EE",
 		"supervisor": "group-SML-SML",
-		"title": "NDA Bilfinger Tebodin",
+		"title": "0227007913 | NDA Bilfinger Tebodin",
 		"description": "0227007913",
 		"group": "SML SML",
 		"status": "ContractInactive",
@@ -255,12 +241,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Smlouva na zachování mlčenlivosti při mo"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "DA9106D849001EDD96B6BD027BE1021C",
 		"supervisor": "group-IZ-ROZPOCET",
-		"title": "Rekonstrukce Bonbonek",
+		"title": "229700.06 | Rekonstrukce Bonbonek",
 		"description": "229700.06",
 		"group": "IZ ROZPOCET",
 		"status": "ContractWarning",
@@ -279,12 +264,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Jedná se o aktualizaci IŽ vlivem posunu"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "DA9106D849001EDBBFCBFD34AA554222",
 		"supervisor": "group-PCNL-PCNL-neaktivni",
-		"title": "Rekonstrukce Bonbonek",
+		"title": "2021003881 | Rekonstrukce Bonbonek",
 		"description": "2021003881",
 		"group": "PCNL PCNL",
 		"status": "ContractInactive",
@@ -300,12 +284,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Předmětem VŘ je realizace akce Rekonstru"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "DA9106D849001EECB5A1AC19771D444F",
 		"supervisor": "group-VR-VR",
-		"title": "PTK Rekonstrukce Bonbonek",
+		"title": "VR/0230008763 | PTK Rekonstrukce Bonbonek",
 		"description": "VR/0230008763",
 		"group": "VR VR",
 		"status": "ContractInactive",
@@ -321,12 +304,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "PTK k rekonstrukci Bonbonku a opravě stř"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "DA9106D849001EDC80B064F46B305E20",
 		"supervisor": "group-VR-VR",
-		"title": "Rekonstrukce Bonbonek",
+		"title": "VR/0229008616 | Rekonstrukce Bonbonek",
 		"description": "VR/0229008616",
 		"group": "VR VR",
 		"status": "ContractInactive",
@@ -342,12 +324,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Rekonstrukce Bonbonku a oprava střešního"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "2EACA7EB6F021EDE96922CBD32259F5F",
 		"supervisor": "group-SML-SML",
-		"title": "Rekonstrukce Bonbonek-servis",
+		"title": "0228010159 | Rekonstrukce Bonbonek-servis",
 		"description": "0228010159",
 		"group": "SML SML",
 		"status": "ContractInactive",
@@ -363,12 +344,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Servisní smlouva po dobu záruky k rekons"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "2EACA7EB6F021EDE96926867096EC025",
 		"supervisor": "group-SML-SML",
-		"title": "Rekonstrukce Bonbonek-servis posuv.dveří",
+		"title": "0228010160 | Rekonstrukce Bonbonek-servis posuv.dveří",
 		"description": "0228010160",
 		"group": "SML SML",
 		"status": "ContractInactive",
@@ -384,12 +364,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Servisní smlouva po dobu záruky k rekons"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "2EACA7EB6F021EDE9689E9E3BF7E165F",
 		"supervisor": "group-SML-SML",
-		"title": "Rekonstrukce Bonbonek",
+		"title": "0228010157 | Rekonstrukce Bonbonek",
 		"description": "0228010157",
 		"group": "SML SML",
 		"status": "ContractInactive",
@@ -405,12 +384,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Smlouva o dílo na rekonstrukci Bonbonku"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "2EACA7EB6F021EEE9692767D5076DA55",
 		"supervisor": "group-SML-SML",
-		"title": "Rekonstrukce Bonbonek-servis výtahů",
+		"title": "0228010161 | Rekonstrukce Bonbonek-servis výtahů",
 		"description": "0228010161",
 		"group": "SML SML",
 		"status": "ContractInactive",
@@ -426,12 +404,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Servisní smlouva po dobu záruky k rekons"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "DA910693144F1EDFA2D96F858E1FC959",
 		"supervisor": "2EACA7EB6F021EEE9692767D5076DA55",
-		"title": "Test",
+		"title": "000138 | Test",
 		"description": "000138",
 		"group": "ZFS ZFS",
 		"status": "ContractInactive",
@@ -447,12 +424,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": null
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "DA9106D849001EDC94BE9BF2DAC7036B",
 		"supervisor": "group-PCNL-PCNL-neaktivni",
-		"title": "Rekonstrukce Bonbonek",
+		"title": "2021004025 | Rekonstrukce Bonbonek",
 		"description": "2021004025",
 		"group": "PCNL PCNL",
 		"status": "ContractInactive",
@@ -468,12 +444,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Jedná se o aktualizaci IŽ vlivem posunu"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "DA9106D849001EDA8CD83C5C99BC8009",
 		"supervisor": "group-PCNL-PCNL-neaktivni",
-		"title": "Rekonstrukce Bonbonek - Konzultanti",
+		"title": "2020002928 | Rekonstrukce Bonbonek - Konzultanti",
 		"description": "2020002928",
 		"group": "PCNL PCNL",
 		"status": "ContractInactive",
@@ -489,12 +464,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Předběžná tržní konzultace pro vyjasnění"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "DA9106D849001EDA8CDAB27DC2B7406D",
 		"supervisor": "group-VR-VR",
-		"title": "PTK_Rekonstrukce Bonbonek - Konzultanti",
+		"title": "VR/0227008158 | PTK_Rekonstrukce Bonbonek - Konzultanti",
 		"description": "VR/0227008158",
 		"group": "VR VR",
 		"status": "ContractInactive",
@@ -510,12 +484,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Předběžná tržní konzultace pro vyjasnění"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "DA910363B20C1EDA80BF4391579F5C95",
 		"supervisor": "group-PCNL-PCNL-neaktivni",
-		"title": "Žádost o dotaci - \"Bonbónek\"",
+		"title": "2019002764 | Žádost o dotaci - \"Bonbónek\"",
 		"description": "2019002764",
 		"group": "PCNL PCNL",
 		"status": "ContractInactive",
@@ -531,12 +504,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Letiště Praha a.s. se zájmem naplňování"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "DA910363B20C1EDA82BEA02B26A75815",
 		"supervisor": "DA9106D849001EDA8CD83C5C99BC8009",
-		"title": "Konzultant - dotace \"Bonbónek\"",
+		"title": "VR/0227008102 | Konzultant - dotace \"Bonbónek\"",
 		"description": "VR/0227008102",
 		"group": "VR VR",
 		"status": "ContractInactive",
@@ -552,12 +524,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Záměrem Letiště Praha se zájmem naplňová"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "DA9106D849001EDAA589C77CCD430049",
 		"supervisor": "group-SML-SML",
-		"title": "Konzultant - dotace \"Bonbónek\"",
+		"title": "0227007086 | Konzultant - dotace \"Bonbónek\"",
 		"description": "0227007086",
 		"group": "SML SML",
 		"status": "ContractInactive",
@@ -573,12 +544,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Smlouva s vítězem poptávkového řízení VR"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "DA9106D849001EDB8EDBD40AA56980DA",
 		"supervisor": "group-SML-DODATEK-neaktivni",
-		"title": "Dodatek 1 - konzultant dotace Bonbonek",
+		"title": "0227007086 | Dodatek 1 - konzultant dotace Bonbonek",
 		"description": "0227007086",
 		"group": "SML DODATEK",
 		"status": "ContractInactive",
@@ -594,12 +564,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Dodatkem č. 1 se mění pouze lhůty jednot"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "DA910363B20C1EE8B394A482A05215AB",
 		"supervisor": "group-IZ-PODAKCE-neaktivni",
-		"title": "Rekonstrukce Bonbonek",
+		"title": "229700.01 | Rekonstrukce Bonbonek",
 		"description": "229700.01",
 		"group": "IZ PODAKCE",
 		"status": "ContractInformation",
@@ -615,12 +584,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Předmětem investičního záměru je pořízen"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "DA910363B20C1ED990977E5EAED55DE0",
 		"supervisor": "group-IZ-PODAKCE-neaktivni",
-		"title": "Rekonstrukce Bonbonek",
+		"title": "229700.03 | Rekonstrukce Bonbonek",
 		"description": "229700.03",
 		"group": "IZ PODAKCE",
 		"status": "ContractInformation",
@@ -636,12 +604,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Podakce 22970. Předmětem IŽ je zpracován"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "DA9106D849001EEA86F26E166602CFA5",
 		"supervisor": "group-PCNL-PCNL-neaktivni",
-		"title": "",
+		"title": "2018001781",
 		"description": "2018001781",
 		"group": "PCNL PCNL",
 		"status": "ContractInactive",
@@ -657,12 +624,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": ""
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "DA9106D849001EEA86F26E16661A8FA5",
 		"supervisor": "group-PCNL-PCNL-neaktivni",
-		"title": "",
+		"title": "2019001792",
 		"description": "2019001792",
 		"group": "PCNL PCNL",
 		"status": "ContractInactive",
@@ -678,12 +644,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": ""
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "DA910363B20C1ED9A1ED6E75F2C6CA42",
 		"supervisor": "group-IZ-PODAKCE-neaktivni",
-		"title": "Rekonstrukce Bonbonek",
+		"title": "229700.04 | Rekonstrukce Bonbonek",
 		"description": "229700.04",
 		"group": "IZ PODAKCE",
 		"status": "ContractInformation",
@@ -699,12 +664,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Předmětem dodatku pro rok 2020 je pokrač"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "DA9106D849001EDA99EEF39A8648C9AD",
 		"supervisor": "group-IZ-DODATEK",
-		"title": "Rekonstrukce Bonbonek",
+		"title": "229700.04 | Rekonstrukce Bonbonek",
 		"description": "229700.04",
 		"group": "IZ DODATEK",
 		"status": "ContractInformation",
@@ -720,12 +684,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Předmětem dodatku pro roky 2020 - 2023 j"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "DA9106D849001EEBA4C05C42E9C091F5",
 		"supervisor": "group-PCNL-PCNL-neaktivni",
-		"title": "Rekonstrukce Bonbonek",
+		"title": "2021003672 | Rekonstrukce Bonbonek",
 		"description": "2021003672",
 		"group": "PCNL PCNL",
 		"status": "ContractInactive",
@@ -741,12 +704,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Předmětem PCNL je požadavek na přípravu"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "DA9106D849001EEC89A900173A12503B",
 		"supervisor": "group-PCNL-PCNL-neaktivni",
-		"title": "Rekonstrukce Bonbonek",
+		"title": "2021003943 | Rekonstrukce Bonbonek",
 		"description": "2021003943",
 		"group": "PCNL PCNL",
 		"status": "ContractInactive",
@@ -762,12 +724,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Dohoda o narovnání SaT"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "DA9106D849001EEC89B57B313A2B8BC4",
 		"supervisor": "group-SML-SML",
-		"title": "Dohoda o narovnání",
+		"title": "0230008337 | Dohoda o narovnání",
 		"description": "0230008337",
 		"group": "SML SML",
 		"status": "ContractInactive",
@@ -783,12 +744,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Dohoda o narovnání k ev. č. Smlouvy Obje"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "DA9106D849001EDD88C47F1BD560401A",
 		"supervisor": "group-PCNL-PCNL-neaktivni",
-		"title": "Rekonstrukce Bonbonek",
+		"title": "2022004399 | Rekonstrukce Bonbonek",
 		"description": "2022004399",
 		"group": "PCNL PCNL",
 		"status": "ContractInactive",
@@ -804,12 +764,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Předmětem dodatku č.2 k SoD je zpracován"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "DA9106D849001EDDB3A785D5A0984028",
 		"supervisor": "group-PCNL-PCNL-neaktivni",
-		"title": "Rekonstrukce Bonbonek - PTK Nábytek",
+		"title": "2023004730 | Rekonstrukce Bonbonek - PTK Nábytek",
 		"description": "2023004730",
 		"group": "PCNL PCNL",
 		"status": "ContractInactive",
@@ -825,12 +784,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Předmětem plnění je vypsání Předběžných"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "DA9106D849001EDDB68A643A22910035",
 		"supervisor": "DA910363B20C1ED9A1ED6E75F2C6CA42",
-		"title": "PTK „Dodávka nábytku–Bonbon“",
+		"title": "VR/0230008957 | PTK „Dodávka nábytku–Bonbon“",
 		"description": "VR/0230008957",
 		"group": "VR VR",
 		"status": "ContractInformation",
@@ -846,12 +804,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Předmětem plnění je vypsání Předběžných"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "DA9106D849001EDABDE69D7C08B6428F",
 		"supervisor": "group-PCNL-PCNL-aktivni",
-		"title": "Rekonstrukce Bonbonek",
+		"title": "2020003340 | Rekonstrukce Bonbonek",
 		"description": "2020003340",
 		"group": "PCNL PCNL",
 		"status": "ContractInformation",
@@ -867,12 +824,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Předmětem dodatku pro roky 2020 - 2023 j"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "DA9106D849001EDB8E94BBC2ECC21E01",
 		"supervisor": "group-PCNL-PCNL-neaktivni",
-		"title": "Rekonstrukce Bonbonek-dotace_dodatek1",
+		"title": "2020003488 | Rekonstrukce Bonbonek-dotace_dodatek1",
 		"description": "2020003488",
 		"group": "PCNL PCNL",
 		"status": "ContractInactive",
@@ -888,12 +844,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Změna lhůty dodání služby Přípravné fáze"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "DA9106D849001EDBA7ACC28CD4269B10",
 		"supervisor": "group-PCNL-PCNL-neaktivni",
-		"title": "Rekonstrukce Bonbonek",
+		"title": "2021003694 | Rekonstrukce Bonbonek",
 		"description": "2021003694",
 		"group": "PCNL PCNL",
 		"status": "ContractInactive",
@@ -909,12 +864,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Předmětem PCNL je požadavek na přípravu"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "DA9106D849001EEBA7BE1815AE8D5218",
 		"supervisor": "DA9106D849001EDABDE69D7C08B6428F",
-		"title": "Dopracování PD Administrativní budova T1",
+		"title": "VR/0227008530 | Dopracování PD Administrativní budova T1",
 		"description": "VR/0227008530",
 		"group": "VR VR",
 		"status": "ContractInformation",
@@ -930,12 +884,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Pokračování projektových prací od stupně"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "DA9106D849001EDBB18840DE65808041",
 		"supervisor": "group-SML-SML",
-		"title": "Dopracování PD Administrativní budova T1",
+		"title": "0227008082 | Dopracování PD Administrativní budova T1",
 		"description": "0227008082",
 		"group": "SML SML",
 		"status": "ContractInactive",
@@ -951,12 +904,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Pokračování projektových prací od stupně"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "2EACA7EB6F021EDF8AC89BA5F65D4073",
 		"supervisor": "group-SML-DODATEK-neaktivni",
-		"title": "D5_Dopracování PD Admin. budova T1",
+		"title": "0227008082 | D5_Dopracování PD Admin. budova T1",
 		"description": "0227008082",
 		"group": "SML DODATEK",
 		"status": "ContractInactive",
@@ -972,12 +924,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Dodatek č. 5 ke smlouvě na vypracování p"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "2EACA7EB6F021EDEB2B72B9CA94DD1A8",
 		"supervisor": "group-SML-DODATEK-neaktivni",
-		"title": "D4_Dopracování PD Admin. budova T1",
+		"title": "0227008082 | D4_Dopracování PD Admin. budova T1",
 		"description": "0227008082",
 		"group": "SML DODATEK",
 		"status": "ContractInactive",
@@ -993,12 +944,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Dodatek č. 3 ke smlouvě na vypracování p"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "2EACA7EB6F021EDDBCDE93A86944C23D",
 		"supervisor": "group-SML-DODATEK-neaktivni",
-		"title": "D3_Dopracování PD Admin. budova T1",
+		"title": "0227008082 | D3_Dopracování PD Admin. budova T1",
 		"description": "0227008082",
 		"group": "SML DODATEK",
 		"status": "ContractInactive",
@@ -1014,12 +964,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Dodatek č. 3 ke smlouvě na vypracování p"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "DA9106D849001EDD89A9357D34DF803C",
 		"supervisor": "group-SML-DODATEK-neaktivni",
-		"title": "D2_Dopracování PD Admin. budova T1",
+		"title": "0227008082 | D2_Dopracování PD Admin. budova T1",
 		"description": "0227008082",
 		"group": "SML DODATEK",
 		"status": "ContractInactive",
@@ -1035,12 +984,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Dodatek č. 2 ke smlouvě na vypracování p"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "DA9106D849001EDC958A8286F475838D",
 		"supervisor": "group-SML-DODATEK-neaktivni",
-		"title": "D1_Dopracování PD Admin. budova T1",
+		"title": "0227008082 | D1_Dopracování PD Admin. budova T1",
 		"description": "0227008082",
 		"group": "SML DODATEK",
 		"status": "ContractInactive",
@@ -1056,12 +1004,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Dodatek č. 1 ke smlouvě na vypracování p"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "DA9106D849001EDBB0C08323AB184B19",
 		"supervisor": "group-PCNL-PCNL-neaktivni",
-		"title": "Rekonstrukce Bonbonek",
+		"title": "2021003768 | Rekonstrukce Bonbonek",
 		"description": "2021003768",
 		"group": "PCNL PCNL",
 		"status": "ContractInactive",
@@ -1077,12 +1024,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Předmětem dodatku pro roky 2020 - 2023 j"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "DA9106D849001EDBB0C088BD44E94050",
 		"supervisor": "group-PCNL-PCNL-neaktivni",
-		"title": "Jednostranné odstoupení od SoD na Zhotov",
+		"title": "2021003769 | Jednostranné odstoupení od SoD na Zhotov",
 		"description": "2021003769",
 		"group": "PCNL PCNL",
 		"status": "ContractInactive",
@@ -1098,12 +1044,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Jednostranné odstoupení od SoD na Zhotov"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "DA9106D849001EDBB0F3A88EF3CE0B0F",
 		"supervisor": "group-PCNL-PCNL-neaktivni",
-		"title": "Rekonstrukce Bonbonek",
+		"title": "2021003774 | Rekonstrukce Bonbonek",
 		"description": "2021003774",
 		"group": "PCNL PCNL",
 		"status": "ContractInactive",
@@ -1119,12 +1064,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Předmětem PCNL je Dohoda o zániku smlouv"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "DA9106D849001EDBBCA23D26A2DA0014",
 		"supervisor": "group-PCNL-PCNL-neaktivni",
-		"title": "Rekonstrukce Bonbónu - PTK nábytek",
+		"title": "2021003866 | Rekonstrukce Bonbónu - PTK nábytek",
 		"description": "2021003866",
 		"group": "PCNL PCNL",
 		"status": "ContractInactive",
@@ -1140,12 +1084,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Předmětem je průzkum trhu pomocí tržní k"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "DA9106D849001EEBBD8BB4E1C8B81F68",
 		"supervisor": "DA9106D849001EDA99EEF39A8648C9AD",
-		"title": "PTK - rekonstrukce Bonbónu - nábytek",
+		"title": "VR/0227008604 | PTK - rekonstrukce Bonbónu - nábytek",
 		"description": "VR/0227008604",
 		"group": "VR VR",
 		"status": "ContractInformation",
@@ -1161,12 +1104,11 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Předmětem je průzkum trhu pomocí tržní k"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "2EACA7EB6F021EDDBAE378E3264D4215",
 		"supervisor": "group-PCNL-PCNL-aktivni",
-		"title": "Rekonstrukce Bonbonek",
+		"title": "2023004790 | Rekonstrukce Bonbonek",
 		"description": "2023004790",
 		"group": "PCNL PCNL",
 		"status": "ContractInformation",
@@ -1182,8 +1124,7 @@
 		}, {
 			"label": "Popis předmětu plnění",
 			"value": "Předmětem dodatku jsou projekční víceprá"
-		}],
-		"link": "https://www.seznam.cz"
+		}]
 	}, {
 		"id": "group-PCNL-PCNL-neaktivni",
 		"title": "Neaktivní",

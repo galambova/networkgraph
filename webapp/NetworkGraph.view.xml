@@ -1,109 +1,100 @@
-<core:View
-		controllerName="sap.suite.ui.commons.sample.NetworkGraphOrgChart.NetworkGraph"
-		xmlns:core="sap.ui.core"
-		xmlns="sap.suite.ui.commons.networkgraph"
-		xmlns:layout="sap.suite.ui.commons.networkgraph.layout"
-		height="100%">
-	<Graph
-			id="graph"
-			nodes="{/nodes}"
-			lines="{/lines}"
-			enableWheelZoom="false"
-			layout="Layered"
-			orientation="TopBottom"
-			searchSuggest="suggest"
-			search="search">
+<mvc:View
+    controllerName="sap.suite.ui.commons.sample.NetworkGraphOrgChart.NetworkGraph"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:core="sap.ui.core"
+    xmlns="sap.m"
+    xmlns:custom="sap.suite.ui.commons.sample.NetworkGraphOrgChart.control"
+    height="100%">
 
-		<statuses>
-			<!-- Statusy pro uzly (Nodes) s definicí barvy při výběru a hoveru -->
-			<Status key="ContractSuccess" title="Aktivní"
-					borderColor="sapUiPositiveElement"
-					backgroundColor="sapUiPositiveElement"
-					hoverBorderColor="sapUiPositiveElement"
-					hoverBackgroundColor="sapUiPositiveElement"
-					selectedBorderColor="sapUiPositiveElement"
-					selectedBackgroundColor="sapUiPositiveElement"
-					selectedContentColor="sapUiContentContrastTextColor" />
+    <Page
+        id="page"
+        title="Organizační diagram"
+        showHeader="true"
+        enableScrolling="false">
 
-			<Status key="ContractWarning" title="Varování"
-					borderColor="sapUiCriticalElement"
-					backgroundColor="sapUiCriticalElement"
-					hoverBorderColor="sapUiCriticalElement"
-					hoverBackgroundColor="sapUiCriticalElement"
-					selectedBorderColor="sapUiCriticalElement"
-					selectedBackgroundColor="sapUiCriticalElement"
-					selectedContentColor="sapUiContentContrastTextColor" />
+        <customHeader>
+            <Bar>
+                <contentLeft>
+                    <Title text="Organizační diagram" />
+                </contentLeft>
+                <contentMiddle>
+                    <SearchField
+                        id="searchField"
+                        placeholder="Hledat uzel..."
+                        width="300px"
+                        search="onSearch"
+                        suggest="onSuggest"
+                        enableSuggestions="true"
+                        showSearchButton="true" />
+                </contentMiddle>
+                <contentRight>
+                    <Select
+                        id="levelSelect"
+                        change="onExpandToLevel"
+                        tooltip="Rozbalit do úrovně">
+                        <items>
+                            <core:Item key="1" text="Úroveň 1" />
+                            <core:Item key="2" text="Úroveň 2" />
+                            <core:Item key="3" text="Úroveň 3" />
+                            <core:Item key="4" text="Úroveň 4" />
+                            <core:Item key="5" text="Úroveň 5" />
+                        </items>
+                    </Select>
+                </contentRight>
+            </Bar>
+        </customHeader>
 
-			<Status key="ContractInformation" title="Informace"
-					borderColor="sapUiInformativeElement"
-					backgroundColor="sapUiInformativeElement"
-					hoverBorderColor="sapUiInformativeElement"
-					hoverBackgroundColor="sapUiInformativeElement"
-					selectedBorderColor="sapUiInformativeElement"
-					selectedBackgroundColor="sapUiInformativeElement"
-					selectedContentColor="sapUiContentContrastTextColor" />
+        <subHeader>
+            <Toolbar>
+                <Button
+                    icon="sap-icon://expand-all"
+                    text="Rozbalit vše"
+                    press="onExpandAll"
+                    type="Transparent" />
+                <Button
+                    icon="sap-icon://collapse-all"
+                    text="Sbalit vše"
+                    press="onCollapseAll"
+                    type="Transparent" />
+                <ToolbarSeparator />
+                <Button
+                    icon="sap-icon://zoom-in"
+                    tooltip="Přiblížit"
+                    press="onZoomIn"
+                    type="Transparent" />
+                <Button
+                    icon="sap-icon://zoom-out"
+                    tooltip="Oddálit"
+                    press="onZoomOut"
+                    type="Transparent" />
+                <Button
+                    icon="sap-icon://fit-to-size"
+                    tooltip="Přizpůsobit"
+                    press="onFit"
+                    type="Transparent" />
+                <ToolbarSpacer />
+                <Button
+                    icon="sap-icon://download"
+                    text="Export PNG"
+                    press="onExportImage"
+                    type="Transparent" />
+            </Toolbar>
+        </subHeader>
 
-			<Status key="ContractInactive" title="Neaktivní"
-					borderColor="sapUiNeutralElement"
-					backgroundColor="sapUiNeutralElement"
-					hoverBorderColor="sapUiNeutralElement"
-					hoverBackgroundColor="sapUiNeutralElement"
-					selectedBorderColor="sapUiNeutralElement"
-					selectedBackgroundColor="sapUiNeutralElement"
-					selectedContentColor="sapUiContentContrastTextColor" />
+        <content>
+            <custom:D3OrgChart
+                id="orgChart"
+                width="100%"
+                height="100%"
+                graphData="{/}"
+                initialExpandLevel="2"
+                nodeWidth="300"
+                compact="false"
+                nodeClick="onNodeClick"
+                nodeExpand="onNodeExpand"
+                chartReady="onChartReady" />
+        </content>
 
-			<!-- Statusy pro atributy (ElementAttribute) - pro barvení textu -->
-			<Status key="AttrDefault" contentColor="sapUiContentLabelColor" />
-			<Status key="AttrSuccess" contentColor="sapUiPositiveText" />
-			<Status key="AttrWarning" contentColor="sapUiCriticalText" />
-			<Status key="AttrError" contentColor="sapUiNegativeText" />
-			<Status key="AttrInfo" contentColor="sapUiInformativeText" />
-			<Status key="AttrNeutral" contentColor="sapUiNeutralText" />
-		</statuses>
+    </Page>
 
-		<layoutAlgorithm>
-			<layout:LayeredLayout
-					mergeEdges="true"
-					nodePlacement="Simple" 
-					nodeSpacing="40"/>
-		</layoutAlgorithm>
-		
-		<nodes>
-    <Node
-        key="{id}"
-        title="{title}"
-        description="{description}"
-        icon="{icon}"
-        status="{status}"
-        width="300"
-        collapsed="{collapsed}"
-        attributes="{path: 'attributes', templateShareable: true}"
-        shape="Box"
-        showDetailButton="false">
-        
-        <customData>
-            <core:CustomData key="supervisor" value="{supervisor}"/>
-        </customData>
-        
-        <attributes>
-            <ElementAttribute
-                label="{label}"
-                value="{value}"
-                labelStatus="{labelStatus}"
-                valueStatus="{valueStatus}"/>
-        </attributes>
-
-        <!-- Definice šablony pro akční odkazy -->
-       
-    </Node>
-</nodes>
-
-		<lines>
-			<Line 
-				from="{from}" 
-				to="{to}"
-				arrowOrientation="ParentOf"
-			/>
-		</lines>
-	</Graph>
-</core:View>
+</mvc:View>

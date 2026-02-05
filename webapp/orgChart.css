@@ -1,0 +1,116 @@
+/* Kontejner grafu */
+.d3OrgChartContainer {
+    background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+}
+
+.d3OrgChartInner {
+    background: transparent;
+}
+
+/* Loading stav */
+.d3OrgChartLoading {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.9);
+    z-index: 1000;
+}
+
+.d3OrgChartError {
+    color: #ef4444;
+    font-size: 14px;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Expand/Collapse tlačítko */
+.d3-expand-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    padding: 4px 8px;
+    background: #3b82f6;
+    color: white;
+    border-radius: 12px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 2px 4px rgba(59, 130, 246, 0.3);
+}
+
+.d3-expand-btn:hover {
+    background: #2563eb;
+    transform: scale(1.05);
+}
+
+.d3-expand-icon {
+    font-weight: bold;
+    font-size: 14px;
+    line-height: 1;
+}
+
+.d3-expand-count {
+    font-size: 10px;
+    opacity: 0.9;
+}
+
+/* Node karty */
+.d3-node-card {
+    cursor: pointer;
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.d3-node-card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+    transform: translateY(-2px);
+}
+
+/* Atributy scrollbar */
+.d3-node-attributes::-webkit-scrollbar {
+    width: 4px;
+}
+
+.d3-node-attributes::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.d3-node-attributes::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 2px;
+}
+
+.d3-node-attributes::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+/* Link tlačítko */
+.d3-node-link {
+    transition: all 0.2s ease;
+}
+
+.d3-node-link:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+/* SVG úpravy pro d3-org-chart */
+.svg-chart-container {
+    background: transparent !important;
+}
+
+/* Linie mezi uzly */
+.svg-chart-container path.link {
+    stroke: #94a3b8 !important;
+    stroke-width: 2px !important;
+}
+
+/* Animace pro expand/collapse */
+.node-transition {
+    transition: all 0.3s ease;
+}

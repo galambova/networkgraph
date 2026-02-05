@@ -1,130 +1,214 @@
 sap.ui.define([
-	"sap/ui/model/json/JSONModel",
-	"sap/ui/core/mvc/Controller",
-	"sap/suite/ui/commons/networkgraph/ActionButton",
-	"sap/ui/core/Fragment"
-	
-], function (JSONModel, Controller, ActionButton, Fragment) { // <-- PŘIDAT 'URLHelper'
-	"use strict";
+    "sap/ui/core/mvc/Controller",
+    "sap/ui/model/json/JSONModel",
+    "sap/ui/core/Fragment",
+    "sap/m/MessageToast"
+], function (Controller, JSONModel, Fragment, MessageToast) {
+    "use strict";
 
-	var GraphController = Controller.extend("sap.suite.ui.commons.sample.NetworkGraphOrgChart.NetworkGraph");
+    var STARTING_PROFILE = "DA910363B20C1EE8B394A345501815AB";
 
-	// Nastavení kořenového uzlu, od kterého se graf začne vykreslovat
-	var STARTING_PROFILE = "DA910363B20C1EE8B394A345501815AB";
+    return Controller.extend("sap.suite.ui.commons.sample.NetworkGraphOrgChart.NetworkGraph", {
 
-	GraphController.prototype.onInit = function () {
-		this._oModel = new JSONModel(sap.ui.require.toUrl("sap/suite/ui/commons/sample/NetworkGraphOrgChart/graph.json"));
-		this.getView().setModel(this._oModel);
+        onInit: function () {
+            // Model pro data grafu
+            this._oModel = new JSONModel();
+            this.getView().setModel(this._oModel);
 
-		this._graph = this.byId("graph");
+            // Načtení dat
+            this._oModel.loadData(
+                sap.ui.require.toUrl("sap/suite/ui/commons/sample/NetworkGraphOrgChart/graph.json")
+            ).then(function () {
+                // Data načtena, graf se inicializuje automaticky přes binding
+            }.bind(this)).catch(function (err) {
+                console.error("Chyba při načítání dat:", err);
+                MessageToast.show("Nepodařilo se načíst data grafu");
+            });
 
-		// Po načtení dat nastavíme viditelný "root" grafu
-		this._oModel.attachRequestCompleted(function () {
-			this._graph.setFocus({
-				key: STARTING_PROFILE,
-				animation: "smooth"
-			});
-		}.bind(this));
+            // Reference na graf
+            this._chart = this.byId("orgChart");
+        },
 
-		// Přidáme tlačítko pro detail do každého uzlu
-		this._graph.attachEvent("beforeLayouting", function () {
-			this._graph.getNodes().forEach(function (oNode) {
-				// Získáme data pro daný uzel
-				var oNodeData = oNode.getBindingContext().getObject();
-		
-				// Robustnější přístup: vždy smažeme a znovu vytvoříme tlačítka,
-				// abychom předešli duplikacím při rerenderingu.
-				oNode.destroyActionButtons();
-		
-				// 1. Přidáme tlačítko pro ODKAZ, pokud existuje v datech
-				if (oNodeData && oNodeData.link) {
-					oNode.addActionButton(new ActionButton({
-						title: "Otevřít odkaz",
-						icon: "sap-icon://chain-link", // Jiná ikona pro odlišení
-						press: function () {
-							// Standardní a bezpečný způsob přesměrování v UI5
-							sap.m.URLHelper.redirect(oNodeData.link, true);
-						}
-					}));
-				}
-				
-				// 2. Přidáme tlačítko pro DETAIL, pokud má uzel atributy
-				if (oNodeData && oNodeData.attributes && oNodeData.attributes.length > 0) {
-					oNode.addActionButton(new ActionButton({
-						title: "Detail",
-						icon: "sap-icon://detail-view",
-						press: function (oEvent) {
-							this._openDetail(oNode, oEvent.getParameter("buttonElement"));
-						}.bind(this)
-					}));
-				}
-			}, this);
-		}.bind(this));
-	};
+        onExit: function () {
+            if (this._oDetailPopover) {
+                this._oDetailPopover.destroy();
+            }
+        },
 
-	GraphController.prototype.onExit = function () {
-		if (this._oQuickView) {
-			this._oQuickView.destroy();
-		}
-	};
-	
-	// Funkce pro otevření detailu uzlu (popover)
-	GraphController.prototype._openDetail = function (oNode, oButton) {
-		var oNodeData = oNode.getBindingContext().getObject();
+        /**
+         * Event handler pro klik na uzel
+         */
+        onNodeClick: function (oEvent) {
+            var oNodeData = oEvent.getParameter("nodeData");
+            var oDomRef = oEvent.getParameter("domRef");
 
-		// Pokud uzel nemá atributy, neotevíráme detail
-		if (!oNodeData.attributes || oNodeData.attributes.length === 0) {
-			return;
-		}
+            // Otevřeme detail popover, pokud má atributy
+            if (oNodeData.attributes && oNodeData.attributes.length > 0) {
+                this._openDetailPopover(oNodeData, oDomRef);
+            }
+        },
 
-		if (!this._oQuickView) {
-			Fragment.load({
-				name: "sap.suite.ui.commons.sample.NetworkGraphOrgChart.TooltipFragment",
-				controller: this
-			}).then(function (oFragment) {
-				this._oQuickView = oFragment;
-				this.getView().addDependent(this._oQuickView);
-				this._oQuickView.setModel(new JSONModel(oNodeData));
-				this._oQuickView.openBy(oButton);
-			}.bind(this));
-		} else {
-			this._oQuickView.setModel(new JSONModel(oNodeData));
-			this._oQuickView.openBy(oButton);
-		}
-	};
+        /**
+         * Event handler pro expand/collapse uzlu
+         */
+        onNodeExpand: function (oEvent) {
+            var sNodeId = oEvent.getParameter("nodeId");
+            var bExpanded = oEvent.getParameter("expanded");
+            
+            console.log("Uzel " + sNodeId + " byl " + (bExpanded ? "rozbalen" : "sbalen"));
+        },
 
-	GraphController.prototype.handleClose = function() {
-		this._oQuickView.close();
-	};
+        /**
+         * Event handler pro dokončení inicializace grafu
+         */
+        onChartReady: function () {
+            // Focus na výchozí uzel
+            if (STARTING_PROFILE) {
+                setTimeout(function () {
+                    this._chart.focusOnNode(STARTING_PROFILE, true);
+                }.bind(this), 500);
+            }
+        },
 
-	// Search a suggest funkce zůstávají pro vyhledávání
-	GraphController.prototype.search = function (oEvent) {
-		var sKey = oEvent.getParameter("key");
-		if (sKey) {
-			this._graph.setFocus({
-				key: sKey,
-				animation: "smooth"
-			});
-		}
-	};
+        /**
+         * Otevře detail popover pro uzel
+         */
+        _openDetailPopover: function (oNodeData, oDomRef) {
+            if (!this._oDetailPopover) {
+                Fragment.load({
+                    id: this.getView().getId(),
+                    name: "sap.suite.ui.commons.sample.NetworkGraphOrgChart.fragment.NodeDetailPopover",
+                    controller: this
+                }).then(function (oPopover) {
+                    this._oDetailPopover = oPopover;
+                    this.getView().addDependent(this._oDetailPopover);
+                    this._showDetailPopover(oNodeData, oDomRef);
+                }.bind(this));
+            } else {
+                this._showDetailPopover(oNodeData, oDomRef);
+            }
+        },
 
-	GraphController.prototype.suggest = function (oEvent) {
-		var aSuggestionItems = [],
-			aNodes = this._oModel.getData().nodes,
-			sTerm = oEvent.getParameter("term").toLowerCase();
+        _showDetailPopover: function (oNodeData, oDomRef) {
+            // Nastavíme model pro popover
+            this._oDetailPopover.setModel(new JSONModel(oNodeData));
+            
+            // Otevřeme popover
+            if (oDomRef) {
+                this._oDetailPopover.openBy(oDomRef);
+            }
+        },
 
-		aNodes.forEach(function(oNode) {
-			if (oNode.title && oNode.title.toLowerCase().indexOf(sTerm) !== -1) {
-				aSuggestionItems.push(new sap.ui.core.ListItem({
-					key: oNode.id,
-					text: oNode.title,
-					additionalText: oNode.description
-				}));
-			}
-		});
+        /**
+         * Zavře detail popover
+         */
+        onCloseDetailPopover: function () {
+            if (this._oDetailPopover) {
+                this._oDetailPopover.close();
+            }
+        },
 
-		oEvent.getSource().setSuggestionItems(aSuggestionItems);
-	};
+        // === TOOLBAR AKCE ===
 
-	return GraphController;
+        /**
+         * Vyhledávání
+         */
+        onSearch: function (oEvent) {
+            var sQuery = oEvent.getParameter("query");
+            if (!sQuery) return;
+
+            var aNodes = this._oModel.getProperty("/nodes") || [];
+            var oFoundNode = aNodes.find(function (node) {
+                return (node.title && node.title.toLowerCase().indexOf(sQuery.toLowerCase()) !== -1) ||
+                       (node.description && node.description.toLowerCase().indexOf(sQuery.toLowerCase()) !== -1) ||
+                       (node.id && node.id.toLowerCase().indexOf(sQuery.toLowerCase()) !== -1);
+            });
+
+            if (oFoundNode) {
+                this._chart.focusOnNode(oFoundNode.id, true);
+                MessageToast.show("Nalezeno: " + oFoundNode.title);
+            } else {
+                MessageToast.show("Uzel nenalezen");
+            }
+        },
+
+        /**
+         * Suggest pro vyhledávání
+         */
+        onSuggest: function (oEvent) {
+            var sTerm = oEvent.getParameter("suggestValue").toLowerCase();
+            var oSearchField = oEvent.getSource();
+            var aNodes = this._oModel.getProperty("/nodes") || [];
+
+            oSearchField.destroySuggestionItems();
+
+            if (sTerm.length < 2) return;
+
+            aNodes.forEach(function (node) {
+                if ((node.title && node.title.toLowerCase().indexOf(sTerm) !== -1) ||
+                    (node.description && node.description.toLowerCase().indexOf(sTerm) !== -1)) {
+                    oSearchField.addSuggestionItem(new sap.m.SuggestionItem({
+                        key: node.id,
+                        text: node.title,
+                        description: node.description
+                    }));
+                }
+            });
+        },
+
+        /**
+         * Rozbalit vše
+         */
+        onExpandAll: function () {
+            this._chart.expandAll();
+        },
+
+        /**
+         * Sbalit vše
+         */
+        onCollapseAll: function () {
+            this._chart.collapseAll();
+        },
+
+        /**
+         * Přizpůsobit zobrazení
+         */
+        onFit: function () {
+            this._chart.fit();
+        },
+
+        /**
+         * Přiblížit
+         */
+        onZoomIn: function () {
+            this._chart.zoomIn();
+        },
+
+        /**
+         * Oddálit
+         */
+        onZoomOut: function () {
+            this._chart.zoomOut();
+        },
+
+        /**
+         * Export jako obrázek
+         */
+        onExportImage: function () {
+            this._chart.exportImg({
+                save: true,
+                full: true,
+                scale: 2
+            });
+            MessageToast.show("Graf exportován jako PNG");
+        },
+
+        /**
+         * Rozbalit do určité úrovně
+         */
+        onExpandToLevel: function (oEvent) {
+            var iLevel = parseInt(oEvent.getParameter("selectedItem").getKey(), 10);
+            this._chart.expandToLevel(iLevel);
+        }
+    });
 });

@@ -1,0 +1,70 @@
+<core:FragmentDefinition
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+
+    <ResponsivePopover
+        id="nodeDetailPopover"
+        title="{/title}"
+        contentWidth="400px"
+        placement="Auto"
+        showCloseButton="true">
+
+        <content>
+            <VBox class="sapUiSmallMargin">
+                
+                <!-- Popis uzlu -->
+                <ObjectStatus
+                    visible="{= !!${/description}}"
+                    title="Popis"
+                    text="{/description}"
+                    class="sapUiSmallMarginBottom" />
+
+                <!-- Status -->
+                <ObjectStatus
+                    visible="{= !!${/status}}"
+                    title="Status"
+                    text="{/status}"
+                    state="{= ${/status} === 'ContractSuccess' ? 'Success' : 
+                            ${/status} === 'ContractWarning' ? 'Warning' : 
+                            ${/status} === 'ContractInformation' ? 'Information' : 'None'}"
+                    class="sapUiSmallMarginBottom" />
+
+                <!-- Atributy -->
+                <Panel
+                    headerText="Atributy"
+                    visible="{= ${/attributes} &amp;&amp; ${/attributes}.length > 0}"
+                    expandable="false"
+                    expanded="true">
+                    <List
+                        items="{/attributes}"
+                        showSeparators="Inner">
+                        <StandardListItem
+                            title="{label}"
+                            description="{value}"
+                            info="{valueStatus}"
+                            infoState="{= ${valueStatus} === 'AttrSuccess' ? 'Success' : 
+                                        ${valueStatus} === 'AttrWarning' ? 'Warning' : 
+                                        ${valueStatus} === 'AttrError' ? 'Error' : 'None'}" />
+                    </List>
+                </Panel>
+
+                <!-- Link -->
+                <Link
+                    visible="{= !!${/link}}"
+                    text="Otevřít odkaz"
+                    href="{/link}"
+                    target="_blank"
+                    class="sapUiSmallMarginTop" />
+
+            </VBox>
+        </content>
+
+        <beginButton>
+            <Button
+                text="Zavřít"
+                press="onCloseDetailPopover" />
+        </beginButton>
+
+    </ResponsivePopover>
+
+</core:FragmentDefinition>

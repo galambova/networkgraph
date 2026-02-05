@@ -20,6 +20,7 @@ sap.ui.define(["sap/ui/core/UIComponent"], function(UIComponent) {
 					files: [
 						"NetworkGraph.view.xml",
 						"NetworkGraph.controller.js",
+						"orgChart.css",
 						"graph.json",
 						"TooltipFragment.fragment.xml"
 					]
