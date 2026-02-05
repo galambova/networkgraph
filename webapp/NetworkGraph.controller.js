@@ -3,7 +3,8 @@ sap.ui.define([
 	"sap/ui/core/mvc/Controller",
 	"sap/suite/ui/commons/networkgraph/ActionButton",
 	"sap/ui/core/Fragment"
-], function (JSONModel, Controller, ActionButton, Fragment) {
+	
+], function (JSONModel, Controller, ActionButton, Fragment) { // <-- PŘIDAT 'URLHelper'
 	"use strict";
 
 	var GraphController = Controller.extend("sap.suite.ui.commons.sample.NetworkGraphOrgChart.NetworkGraph");
@@ -28,17 +29,34 @@ sap.ui.define([
 		// Přidáme tlačítko pro detail do každého uzlu
 		this._graph.attachEvent("beforeLayouting", function () {
 			this._graph.getNodes().forEach(function (oNode) {
-				// Vyčistíme případná existující tlačítka, aby se neduplikovala
-				var aActionButtons = oNode.getActionButtons();
-				if (aActionButtons.length === 0) {
-					var oDetailButton = new ActionButton({
+				// Získáme data pro daný uzel
+				var oNodeData = oNode.getBindingContext().getObject();
+		
+				// Robustnější přístup: vždy smažeme a znovu vytvoříme tlačítka,
+				// abychom předešli duplikacím při rerenderingu.
+				oNode.destroyActionButtons();
+		
+				// 1. Přidáme tlačítko pro ODKAZ, pokud existuje v datech
+				if (oNodeData && oNodeData.link) {
+					oNode.addActionButton(new ActionButton({
+						title: "Otevřít odkaz",
+						icon: "sap-icon://chain-link", // Jiná ikona pro odlišení
+						press: function () {
+							// Standardní a bezpečný způsob přesměrování v UI5
+							sap.m.URLHelper.redirect(oNodeData.link, true);
+						}
+					}));
+				}
+				
+				// 2. Přidáme tlačítko pro DETAIL, pokud má uzel atributy
+				if (oNodeData && oNodeData.attributes && oNodeData.attributes.length > 0) {
+					oNode.addActionButton(new ActionButton({
 						title: "Detail",
-						icon: "sap-icon://display-more",
+						icon: "sap-icon://detail-view",
 						press: function (oEvent) {
 							this._openDetail(oNode, oEvent.getParameter("buttonElement"));
 						}.bind(this)
-					});
-					oNode.addActionButton(oDetailButton);
+					}));
 				}
 			}, this);
 		}.bind(this));
