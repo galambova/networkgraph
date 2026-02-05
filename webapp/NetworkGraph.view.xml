@@ -15,11 +15,50 @@
 			search="search">
 
 		<statuses>
-			<Status key="ContractSuccess" title="Aktivní" borderColor="sapUiPositiveElement" backgroundColor="sapUiPositiveElement" />
-			<Status key="ContractWarning" title="Varování" borderColor="sapUiCriticalElement" backgroundColor="sapUiCriticalElement" />
-			<Status key="ContractInformation" title="Informace" borderColor="sapUiInformativeElement" backgroundColor="sapUiInformativeElement" />
-			<Status key="AttributeCritical" contentColor="sapNegativeElementColor" />
-			<Status key="AttributeValueSuccess" contentColor="sapPositiveElementColor" />
+			<!-- Statusy pro uzly (Nodes) s definicí barvy při výběru a hoveru -->
+			<Status key="ContractSuccess" title="Aktivní"
+					borderColor="sapUiPositiveElement"
+					backgroundColor="sapUiPositiveElement"
+					hoverBorderColor="sapUiPositiveElement"
+					hoverBackgroundColor="sapUiPositiveElement"
+					selectedBorderColor="sapUiPositiveElement"
+					selectedBackgroundColor="sapUiPositiveElement"
+					selectedContentColor="sapUiContentContrastTextColor" />
+
+			<Status key="ContractWarning" title="Varování"
+					borderColor="sapUiCriticalElement"
+					backgroundColor="sapUiCriticalElement"
+					hoverBorderColor="sapUiCriticalElement"
+					hoverBackgroundColor="sapUiCriticalElement"
+					selectedBorderColor="sapUiCriticalElement"
+					selectedBackgroundColor="sapUiCriticalElement"
+					selectedContentColor="sapUiContentContrastTextColor" />
+
+			<Status key="ContractInformation" title="Informace"
+					borderColor="sapUiInformativeElement"
+					backgroundColor="sapUiInformativeElement"
+					hoverBorderColor="sapUiInformativeElement"
+					hoverBackgroundColor="sapUiInformativeElement"
+					selectedBorderColor="sapUiInformativeElement"
+					selectedBackgroundColor="sapUiInformativeElement"
+					selectedContentColor="sapUiContentContrastTextColor" />
+
+			<Status key="ContractInactive" title="Neaktivní"
+					borderColor="sapUiNeutralElement"
+					backgroundColor="sapUiNeutralElement"
+					hoverBorderColor="sapUiNeutralElement"
+					hoverBackgroundColor="sapUiNeutralElement"
+					selectedBorderColor="sapUiNeutralElement"
+					selectedBackgroundColor="sapUiNeutralElement"
+					selectedContentColor="sapUiContentContrastTextColor" />
+
+			<!-- Statusy pro atributy (ElementAttribute) - pro barvení textu -->
+			<Status key="AttrDefault" contentColor="sapUiContentLabelColor" />
+			<Status key="AttrSuccess" contentColor="sapUiPositiveText" />
+			<Status key="AttrWarning" contentColor="sapUiCriticalText" />
+			<Status key="AttrError" contentColor="sapUiNegativeText" />
+			<Status key="AttrInfo" contentColor="sapUiInformativeText" />
+			<Status key="AttrNeutral" contentColor="sapUiNeutralText" />
 		</statuses>
 
 		<layoutAlgorithm>
@@ -30,33 +69,36 @@
 		</layoutAlgorithm>
 		
 		<nodes>
-			<Node
-				key="{id}"
-				title="{title}"
-				description="{description}"
-				icon="{icon}"
-				status="{status}"
-				width="300"
-				collapsed="{collapsed}"
-				attributes="{path: 'attributes', templateShareable: true}"
-				shape="Box"
-				showActionLinksButton="false"
-				showDetailButton="false">
-				<customData>
-					<core:CustomData key="supervisor" value="{supervisor}"/>
-				</customData>
-				<attributes>
-					<ElementAttribute
-						label="{label}"
-						value="{value}"
-						labelStatus="{labelStatus}"
-						valueStatus="{valueStatus}"/>
-				</attributes>
-			</Node>
-		</nodes>
+    <Node
+        key="{id}"
+        title="{title}"
+        description="{description}"
+        icon="{icon}"
+        status="{status}"
+        width="300"
+        collapsed="{collapsed}"
+        attributes="{path: 'attributes', templateShareable: true}"
+        shape="Box"
+        showDetailButton="false">
+        
+        <customData>
+            <core:CustomData key="supervisor" value="{supervisor}"/>
+        </customData>
+        
+        <attributes>
+            <ElementAttribute
+                label="{label}"
+                value="{value}"
+                labelStatus="{labelStatus}"
+                valueStatus="{valueStatus}"/>
+        </attributes>
+
+        <!-- Definice šablony pro akční odkazy -->
+       
+    </Node>
+</nodes>
 
 		<lines>
-			<!-- Přidání šipek pro lepší orientaci v hierarchii -->
 			<Line 
 				from="{from}" 
 				to="{to}"
